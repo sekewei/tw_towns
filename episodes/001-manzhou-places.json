@@ -1,0 +1,141 @@
+{
+ "episode": 1,
+ "county": "屏東縣",
+ "township": "滿州鄉",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "滿州鄉",
+   "lat": 22.02085,
+   "lng": 120.83884,
+   "source": "OSM Nominatim",
+   "frac": 0.0052
+  },
+  {
+   "name": "牡丹鄉",
+   "lat": 22.12551,
+   "lng": 120.77092,
+   "source": "OSM Nominatim",
+   "frac": 0.0152
+  },
+  {
+   "name": "太平洋",
+   "lat": 22.05,
+   "lng": 120.95,
+   "source": "示意（海面）",
+   "frac": 0.0177
+  },
+  {
+   "name": "車城鄉",
+   "lat": 22.07395,
+   "lng": 120.71419,
+   "source": "OSM Nominatim",
+   "frac": 0.0201
+  },
+  {
+   "name": "恆春鎮",
+   "lat": 22.00266,
+   "lng": 120.74469,
+   "source": "OSM Nominatim",
+   "frac": 0.0225
+  },
+  {
+   "name": "墾丁",
+   "lat": 21.94309,
+   "lng": 120.80103,
+   "source": "OSM Nominatim",
+   "frac": 0.0468
+  },
+  {
+   "name": "港口溪",
+   "lat": 22.05099,
+   "lng": 120.82674,
+   "source": "OSM Nominatim",
+   "frac": 0.0835
+  },
+  {
+   "name": "佳樂水",
+   "lat": 21.99389,
+   "lng": 120.86361,
+   "source": "OSM Nominatim",
+   "frac": 0.106
+  },
+  {
+   "name": "九棚村",
+   "lat": 22.10944,
+   "lng": 120.87444,
+   "source": "OSM Nominatim",
+   "frac": 0.1085
+  },
+  {
+   "name": "里德村",
+   "lat": 22.02088,
+   "lng": 120.8658,
+   "source": "OSM Nominatim",
+   "frac": 0.2734
+  },
+  {
+   "name": "滿州村",
+   "lat": 22.02518,
+   "lng": 120.83475,
+   "source": "OSM Nominatim",
+   "frac": 0.3267
+  },
+  {
+   "name": "港口村",
+   "lat": 21.98862,
+   "lng": 120.82796,
+   "source": "OSM Nominatim",
+   "frac": 0.3389
+  },
+  {
+   "name": "墾丁國家公園",
+   "lat": 21.99634,
+   "lng": 120.82439,
+   "source": "OSM Nominatim",
+   "frac": 0.5024
+  },
+  {
+   "name": "南仁湖",
+   "lat": 22.08727,
+   "lng": 120.86475,
+   "source": "OSM Nominatim",
+   "frac": 0.5049
+  },
+  {
+   "name": "長樂村",
+   "lat": 22.0749,
+   "lng": 120.84018,
+   "source": "OSM Nominatim",
+   "frac": 0.6722
+  },
+  {
+   "name": "永靖村",
+   "lat": 22.00953,
+   "lng": 120.80819,
+   "source": "OSM Nominatim",
+   "frac": 0.6736
+  },
+  {
+   "name": "響林村",
+   "lat": 22.04807,
+   "lng": 120.8263,
+   "source": "OSM Nominatim",
+   "frac": 0.675
+  },
+  {
+   "name": "港仔村",
+   "lat": 22.12938,
+   "lng": 120.87103,
+   "source": "OSM Nominatim",
+   "frac": 0.6778
+  },
+  {
+   "name": "港口吊橋",
+   "lat": 21.98824,
+   "lng": 120.84181,
+   "source": "OSM Nominatim",
+   "frac": 0.7821
+  }
+ ]
+}
