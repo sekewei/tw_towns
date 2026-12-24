@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""從 episodes.json + episodes/*-script.txt 產生 index.html。
-新增一集：把 mp3/map/script 放進 episodes/，在 episodes.json 最前面加一筆，跑 python3 scripts/build.py，再 push。"""
+"""從 episodes.json + episodes/*-script.txt + *-places.json + *-boundary.geojson 產生 index.html。
+新增一集：把 mp3/map/script/places/boundary 放進 episodes/，在 episodes.json 最前面加一筆
+（含 places、boundary、durationSec），跑 python3 scripts/build.py，再 push。
+places.json 格式見 README.md；沒有 places 的集數只顯示靜態地理位置圖。"""
 import html, json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 eps = json.loads((root / "episodes.json").read_text(encoding="utf-8"))
@@ -9,11 +11,39 @@ for e in eps:
     script = (root / e["script"]).read_text(encoding="utf-8").strip()
     paras = "".join(f"<p>{html.escape(p.strip())}</p>" for p in script.split("\n") if p.strip())
     search = html.escape(f"{e['county']} {e['township']} {e['title']}")
+    dyn = ""
+    if e.get("places") and (root / e["places"]).exists():
+        places = json.loads((root / e["places"]).read_text(encoding="utf-8"))["places"]
+        boundary = None
+        if e.get("boundary") and (root / e["boundary"]).exists():
+            boundary = json.loads((root / e["boundary"]).read_text(encoding="utf-8"))
+        data = {"places": places, "boundary": boundary,
+                "durationSec": e.get("durationSec"), "township": e["township"]}
+        data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+        dyn = f"""
+  <section class="dynmap" data-ep="{e['no']}">
+    <div class="maphead"><strong>動態地圖</strong><span class="nowplace">按播放，地名會跟著旁白出現</span>
+    <label class="alltoggle"><input type="checkbox" class="showall"> 全部顯示</label></div>
+    <div class="mapbox"></div>
+    <ol class="placelist"></ol>
+    <p class="mapnote">紅色半透明是{html.escape(e['township'])}範圍。地名快被提到時先淡淡出現，提到時變亮，之後變暗留著；點地名或編號可以跳到那一段。出現時間用講稿位置估計，不是逐字對時。標記位置為近似，尚未逐點驗證對位。底圖 © OpenStreetMap contributors。</p>
+  </section>
+  <details class="terrain" data-ep="{e['no']}">
+    <summary>3D 地形圖（點開載入）</summary>
+    <div class="t3dview"></div>
+    <div class="t3dctl">
+      <button type="button" class="t3dauto">自動旋轉</button>
+      <button type="button" class="t3dreset">回正視角</button>
+      <label>高度誇張 <input type="range" class="t3dheight" min="0.5" max="3" step="0.1" value="1.5"></label>
+    </div>
+    <p class="t3dstatus mapnote">點開後載入地形。底圖 © OpenStreetMap contributors，高程 AWS Terrain Tiles。</p>
+  </details>
+  <script type="application/json" id="data-{e['no']}">{data_json}</script>"""
     cards.append(f"""
 <article class="ep" data-search="{search}">
   <div class="meta">第 {e['no']} 集 · {e['date']} · {html.escape(e['county'])}{html.escape(e['township'])} · {html.escape(e.get('duration',''))}</div>
   <h2>{html.escape(e['title'])}</h2>
-  <audio controls preload="metadata" src="{e['audio']}"></audio>
+  <audio controls preload="metadata" src="{e['audio']}"></audio>{dyn}
   <figure>
     <img src="{e['map']}" alt="{html.escape(e['county']+e['township'])}地理位置圖" loading="lazy" onclick="zoom(this.src)">
     <figcaption>{html.escape(e['county'])}{html.escape(e['township'])}地理位置圖（點圖放大）。底圖 © OpenStreetMap contributors；紅色半透明為鄉鎮範圍。景點標記位置為示意，尚未逐點驗證對位。</figcaption>
@@ -41,7 +71,36 @@ figure{{margin:14px 0}} figure img{{width:100%;border-radius:10px;cursor:zoom-in
 figcaption{{font-size:.85rem;color:#555;margin-top:6px}}
 details summary{{cursor:pointer;font-weight:600;color:#1d4e4a}}
 .script p{{margin:.6em 0}}
-#light{{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:9;overflow:auto;cursor:zoom-out}}
+.dynmap{{margin:14px 0}}
+.maphead{{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}}
+.maphead .nowplace{{color:#555;font-size:.9rem;flex:1}}
+.alltoggle{{font-size:.9rem;cursor:pointer}}
+.mapbox{{height:420px;border-radius:10px;overflow:hidden;background:#e8eef0;z-index:0}}
+@media(max-width:600px){{.mapbox{{height:340px}}}}
+.mapmsg{{padding:20px;color:#555}}
+.mapnote{{font-size:.85rem;color:#555;margin:8px 0 0}}
+.pinwrap{{background:none;border:none}}
+.pin{{display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;
+ background:#c8432b;color:#fff;font-size:12px;font-weight:700;border:2px solid #fff;
+ box-shadow:0 1px 4px rgba(0,0,0,.4);transition:opacity .4s,transform .4s,background .4s}}
+.pin-preview{{opacity:.45;background:#e08a76}}
+.pin-active{{opacity:1;transform:scale(1.45);background:#a82c14}}
+.pin-past{{opacity:.55;background:#8a6a60}}
+.pin-hidden{{opacity:0}}
+.placelist{{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:10px 0 0}}
+.placelist li button{{border:1px solid #ccc;background:#faf8f4;border-radius:999px;
+ padding:3px 10px;font-size:.85rem;cursor:pointer;color:#333}}
+.placelist li.pl-hidden button{{opacity:.35}}
+.placelist li.pl-preview button{{opacity:.7;border-color:#e08a76}}
+.placelist li.pl-active button{{background:#c8432b;color:#fff;border-color:#c8432b;font-weight:700}}
+.placelist li.pl-past button{{opacity:.6}}
+details.terrain{{margin:14px 0}}
+.t3dview{{border-radius:10px;overflow:hidden;background:#dfe9ec;min-height:60px}}
+.t3dview canvas{{display:block;width:100%}}
+.t3dctl{{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:8px;font-size:.9rem}}
+.t3dctl button{{border:1px solid #1d4e4a;background:#fff;color:#1d4e4a;border-radius:8px;
+ padding:5px 12px;cursor:pointer;font-size:.9rem}}
+#light{{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:99;overflow:auto;cursor:zoom-out}}
 #light img{{width:100%;max-width:none}}
 footer{{text-align:center;color:#666;font-size:.85rem;padding:0 16px 32px}}
 .noresult{{display:none;color:#666;text-align:center;padding:24px}}
@@ -71,6 +130,8 @@ q.addEventListener('input',function(){{
   document.getElementById('none').style.display=shown?'none':'block';
 }});
 </script>
+<script src="assets/map.js"></script>
+<script src="assets/terrain3d.js"></script>
 </body>
 </html>
 """
