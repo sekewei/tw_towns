@@ -1,1 +1,44 @@
-[{"audio":"episodes/003-fuxing.mp3","county":"彰化縣","date":"2026-12-24","duration":"約 9 分 41 秒","map":"episodes/003-fuxing-map.png","no":3,"script":"episodes/003-fuxing-script.txt","title":"為什麼福興鄉東邊種稻、西邊養牛，靠海那一塊還變成濕地？","township":"福興鄉"},{"audio":"episodes/002-xiulin.mp3","county":"花蓮縣","date":"2026-12-23","duration":"約 9 分 15 秒","map":"episodes/002-xiulin-map.png","no":2,"script":"episodes/002-xiulin-script.txt","title":"為什麼台灣面積最大的秀林鄉，人卻只住在邊邊一小條？","township":"秀林鄉"},{"audio":"episodes/001-manzhou.mp3","county":"屏東縣","date":"2026-12-23","duration":"約 9 分 21 秒","map":"episodes/001-manzhou-map.png","no":1,"script":"episodes/001-manzhou-script.txt","title":"為什麼台灣最南邊的滿州鄉，人這麼少？","township":"滿州鄉"}]
+[
+ {
+  "audio": "episodes/003-fuxing.mp3",
+  "county": "彰化縣",
+  "date": "2026-12-24",
+  "duration": "約 9 分 41 秒",
+  "map": "episodes/003-fuxing-map.png",
+  "no": 3,
+  "script": "episodes/003-fuxing-script.txt",
+  "title": "為什麼福興鄉東邊種稻、西邊養牛，靠海那一塊還變成濕地？",
+  "township": "福興鄉",
+  "places": "episodes/003-fuxing-places.json",
+  "boundary": "episodes/003-fuxing-boundary.geojson",
+  "durationSec": 581.36
+ },
+ {
+  "audio": "episodes/002-xiulin.mp3",
+  "county": "花蓮縣",
+  "date": "2026-12-23",
+  "duration": "約 9 分 15 秒",
+  "map": "episodes/002-xiulin-map.png",
+  "no": 2,
+  "script": "episodes/002-xiulin-script.txt",
+  "title": "為什麼台灣面積最大的秀林鄉，人卻只住在邊邊一小條？",
+  "township": "秀林鄉",
+  "places": "episodes/002-xiulin-places.json",
+  "boundary": "episodes/002-xiulin-boundary.geojson",
+  "durationSec": 555.28
+ },
+ {
+  "audio": "episodes/001-manzhou.mp3",
+  "county": "屏東縣",
+  "date": "2026-12-23",
+  "duration": "約 9 分 21 秒",
+  "map": "episodes/001-manzhou-map.png",
+  "no": 1,
+  "script": "episodes/001-manzhou-script.txt",
+  "title": "為什麼台灣最南邊的滿州鄉，人這麼少？",
+  "township": "滿州鄉",
+  "places": "episodes/001-manzhou-places.json",
+  "boundary": "episodes/001-manzhou-boundary.geojson",
+  "durationSec": 561.6
+ }
+]
