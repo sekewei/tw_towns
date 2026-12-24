@@ -1,0 +1,358 @@
+{
+ "episode": 2,
+ "county": "花蓮縣",
+ "township": "秀林鄉",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "秀林鄉",
+   "lat": 24.24,
+   "lng": 121.55,
+   "source": "static map pts (approx)",
+   "frac": 0.0056
+  },
+  {
+   "name": "花蓮縣",
+   "lat": 23.93,
+   "lng": 121.68,
+   "source": "static map pts (approx)",
+   "frac": 0.0133
+  },
+  {
+   "name": "太平洋",
+   "lat": 24.12,
+   "lng": 121.86,
+   "source": "static map pts (approx)",
+   "frac": 0.021
+  },
+  {
+   "name": "中央山脈",
+   "lat": 24.33,
+   "lng": 121.3,
+   "source": "static map pts (approx)",
+   "frac": 0.0657
+  },
+  {
+   "name": "和平溪（舊稱大濁水溪）",
+   "lat": 24.325,
+   "lng": 121.72,
+   "source": "static map pts (approx)",
+   "frac": 0.0692
+  },
+  {
+   "name": "宜蘭縣南澳鄉",
+   "lat": 24.415,
+   "lng": 121.81,
+   "source": "static map pts (approx)",
+   "frac": 0.0706
+  },
+  {
+   "name": "臺中市和平區",
+   "lat": 24.29,
+   "lng": 121.22,
+   "source": "static map pts (approx)",
+   "frac": 0.0782
+  },
+  {
+   "name": "南投縣仁愛鄉",
+   "lat": 24.02,
+   "lng": 121.18,
+   "source": "static map pts (approx)",
+   "frac": 0.0807
+  },
+  {
+   "name": "萬榮鄉",
+   "lat": 23.905,
+   "lng": 121.42,
+   "source": "static map pts (approx)",
+   "frac": 0.0842
+  },
+  {
+   "name": "新城鄉",
+   "lat": 24.128,
+   "lng": 121.65,
+   "source": "static map pts (approx)",
+   "frac": 0.087
+  },
+  {
+   "name": "花蓮市",
+   "lat": 23.977,
+   "lng": 121.605,
+   "source": "static map pts (approx)",
+   "frac": 0.0884
+  },
+  {
+   "name": "吉安鄉",
+   "lat": 23.96,
+   "lng": 121.565,
+   "source": "static map pts (approx)",
+   "frac": 0.0898
+  },
+  {
+   "name": "壽豐鄉",
+   "lat": 23.9,
+   "lng": 121.51,
+   "source": "static map pts (approx)",
+   "frac": 0.0912
+  },
+  {
+   "name": "立霧溪",
+   "lat": 24.185,
+   "lng": 121.655,
+   "source": "static map pts (approx)",
+   "frac": 0.1051
+  },
+  {
+   "name": "南湖大山",
+   "lat": 24.362,
+   "lng": 121.439,
+   "source": "static map pts (approx)",
+   "frac": 0.1278
+  },
+  {
+   "name": "中央尖山",
+   "lat": 24.31,
+   "lng": 121.416,
+   "source": "static map pts (approx)",
+   "frac": 0.1296
+  },
+  {
+   "name": "奇萊山",
+   "lat": 24.086,
+   "lng": 121.323,
+   "source": "static map pts (approx)",
+   "frac": 0.1313
+  },
+  {
+   "name": "合歡東峰",
+   "lat": 24.137,
+   "lng": 121.283,
+   "source": "static map pts (approx)",
+   "frac": 0.1334
+  },
+  {
+   "name": "清水溪",
+   "lat": 24.235,
+   "lng": 121.675,
+   "source": "static map pts (approx)",
+   "frac": 0.1446
+  },
+  {
+   "name": "三棧溪",
+   "lat": 24.09,
+   "lng": 121.615,
+   "source": "static map pts (approx)",
+   "frac": 0.146
+  },
+  {
+   "name": "木瓜溪",
+   "lat": 23.995,
+   "lng": 121.55,
+   "source": "static map pts (approx)",
+   "frac": 0.1474
+  },
+  {
+   "name": "米崙溪",
+   "lat": 24.035,
+   "lng": 121.6,
+   "source": "static map pts (approx)",
+   "frac": 0.1488
+  },
+  {
+   "name": "清水斷崖",
+   "lat": 24.21,
+   "lng": 121.69,
+   "source": "static map pts (approx)",
+   "frac": 0.1617
+  },
+  {
+   "name": "和平村",
+   "lat": 24.306,
+   "lng": 121.752,
+   "source": "static map pts (approx)",
+   "frac": 0.1959
+  },
+  {
+   "name": "崇德村",
+   "lat": 24.205,
+   "lng": 121.685,
+   "source": "static map pts (approx)",
+   "frac": 0.1973
+  },
+  {
+   "name": "富世村",
+   "lat": 24.165,
+   "lng": 121.615,
+   "source": "static map pts (approx)",
+   "frac": 0.1987
+  },
+  {
+   "name": "秀林村（舊稱武士林）・鄉公所",
+   "lat": 24.125,
+   "lng": 121.61,
+   "source": "static map pts (approx)",
+   "frac": 0.2001
+  },
+  {
+   "name": "景美村",
+   "lat": 24.098,
+   "lng": 121.605,
+   "source": "static map pts (approx)",
+   "frac": 0.2015
+  },
+  {
+   "name": "佳民村",
+   "lat": 24.06,
+   "lng": 121.58,
+   "source": "static map pts (approx)",
+   "frac": 0.2029
+  },
+  {
+   "name": "水源村",
+   "lat": 24.025,
+   "lng": 121.565,
+   "source": "static map pts (approx)",
+   "frac": 0.2043
+  },
+  {
+   "name": "銅門村",
+   "lat": 23.99,
+   "lng": 121.515,
+   "source": "static map pts (approx)",
+   "frac": 0.2057
+  },
+  {
+   "name": "文蘭村",
+   "lat": 23.965,
+   "lng": 121.5,
+   "source": "static map pts (approx)",
+   "frac": 0.2071
+  },
+  {
+   "name": "台八線中橫公路",
+   "lat": 24.185,
+   "lng": 121.44,
+   "source": "static map pts (approx)",
+   "frac": 0.2836
+  },
+  {
+   "name": "大禮部落",
+   "lat": 24.192,
+   "lng": 121.628,
+   "source": "static map pts (approx)",
+   "frac": 0.3758
+  },
+  {
+   "name": "大同部落",
+   "lat": 24.202,
+   "lng": 121.6,
+   "source": "static map pts (approx)",
+   "frac": 0.3769
+  },
+  {
+   "name": "北迴鐵路",
+   "lat": 24.255,
+   "lng": 121.7,
+   "source": "static map pts (approx)",
+   "frac": 0.4073
+  },
+  {
+   "name": "台九線蘇花公路／蘇花改",
+   "lat": 24.27,
+   "lng": 121.715,
+   "source": "static map pts (approx)",
+   "frac": 0.409
+  },
+  {
+   "name": "長春祠",
+   "lat": 24.16,
+   "lng": 121.625,
+   "source": "static map pts (approx)",
+   "frac": 0.4321
+  },
+  {
+   "name": "燕子口",
+   "lat": 24.17,
+   "lng": 121.575,
+   "source": "static map pts (approx)",
+   "frac": 0.4335
+  },
+  {
+   "name": "九曲洞",
+   "lat": 24.17,
+   "lng": 121.543,
+   "source": "static map pts (approx)",
+   "frac": 0.4349
+  },
+  {
+   "name": "布洛灣",
+   "lat": 24.171,
+   "lng": 121.573,
+   "source": "static map pts (approx)",
+   "frac": 0.4363
+  },
+  {
+   "name": "砂卡礑",
+   "lat": 24.169,
+   "lng": 121.609,
+   "source": "static map pts (approx)",
+   "frac": 0.4377
+  },
+  {
+   "name": "天祥（舊稱塔比多）",
+   "lat": 24.182,
+   "lng": 121.495,
+   "source": "static map pts (approx)",
+   "frac": 0.4401
+  },
+  {
+   "name": "大禹嶺",
+   "lat": 24.168,
+   "lng": 121.31,
+   "source": "static map pts (approx)",
+   "frac": 0.4422
+  },
+  {
+   "name": "太魯閣國家公園",
+   "lat": 24.26,
+   "lng": 121.47,
+   "source": "static map pts (approx)",
+   "frac": 0.4635
+  },
+  {
+   "name": "太魯閣峽谷",
+   "lat": 24.2,
+   "lng": 121.52,
+   "source": "static map pts (approx)",
+   "frac": 0.4726
+  },
+  {
+   "name": "錐麓古道",
+   "lat": 24.173,
+   "lng": 121.56,
+   "source": "static map pts (approx)",
+   "frac": 0.519
+  },
+  {
+   "name": "亞洲水泥新城山礦場",
+   "lat": 24.15,
+   "lng": 121.632,
+   "source": "static map pts (approx)",
+   "frac": 0.54
+  },
+  {
+   "name": "和平產業園區・和平港",
+   "lat": 24.298,
+   "lng": 121.762,
+   "source": "static map pts (approx)",
+   "frac": 0.5431
+  },
+  {
+   "name": "慕谷慕魚",
+   "lat": 23.973,
+   "lng": 121.468,
+   "source": "static map pts (approx)",
+   "frac": 0.7974
+  }
+ ]
+}
