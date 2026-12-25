@@ -139,6 +139,34 @@
           });
         });
       }
+      // 村里輪廓（綠）與河流（藍）／公路（棕）線條先淡淡畫進貼圖，同步亮線另外疊
+      function drawRing(ring, fill, stroke, width) {
+        tctx.beginPath();
+        ring.forEach(function (c, i) {
+          var xy = texXY(c[0], c[1]);
+          if (i === 0) tctx.moveTo(xy[0], xy[1]); else tctx.lineTo(xy[0], xy[1]);
+        });
+        if (fill) { tctx.fillStyle = fill; tctx.fill(); }
+        tctx.strokeStyle = stroke; tctx.lineWidth = width; tctx.stroke();
+      }
+      function eachRing(geom, fn) {
+        var polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.coordinates;
+        polys.forEach(function (poly) { poly.forEach(fn); });
+      }
+      function eachLine(geom, fn) {
+        var lines = geom.type === 'LineString' ? [geom.coordinates] : geom.coordinates;
+        lines.forEach(fn);
+      }
+      var lineW = Math.max(2, osm.canvas.width / 500);
+      if (data.villages) data.villages.features.forEach(function (f) {
+        eachRing(f.geometry, function (ring) {
+          drawRing(ring, 'rgba(46,125,50,0.13)', 'rgba(46,125,50,0.8)', lineW);
+        });
+      });
+      if (data.lines) data.lines.features.forEach(function (f) {
+        var col = f.properties.kind === 'river' ? 'rgba(37,99,235,0.75)' : 'rgba(180,83,9,0.75)';
+        eachLine(f.geometry, function (line) { drawRing(line, null, col, lineW * 1.4); });
+      });
       var latC = (bbox.lat0 + bbox.lat1) / 2;
       var widthKm = (bbox.lng1 - bbox.lng0) * 111.32 * Math.cos(latC * Math.PI / 180);
       var depthKm = (mercY(bbox.lat1) - mercY(bbox.lat0)) * 6378.137;
@@ -229,6 +257,33 @@
         group.add(sp);
         return { dot: dot, label: sp, place: p };
       });
+      // 同步亮線：村里輪廓／河流／公路貼著地形，隨旁白亮暗
+      var overlayLines = [];
+      function addOverlay(coords, color, feat, closed) {
+        var pos = [], hs = [];
+        coords.forEach(function (c) {
+          var uv = uvOf(c[0], c[1]);
+          var h = elevAt(uv[0], uv[1]) / 1000;
+          hs.push(h);
+          pos.push((uv[0] - 0.5) * widthKm, h, (uv[1] - 0.5) * depthKm);
+        });
+        if (pos.length < 6) return;
+        var g = new THREE.BufferGeometry();
+        g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+        var mat = new THREE.LineBasicMaterial({ color: color, transparent: true, opacity: 0, depthTest: false });
+        var line = closed ? new THREE.LineLoop(g, mat) : new THREE.Line(g, mat);
+        line.renderOrder = 5;
+        line.userData = { heights: hs, feat: feat };
+        group.add(line);
+        overlayLines.push(line);
+      }
+      if (data.villages) data.villages.features.forEach(function (f) {
+        eachRing(f.geometry, function (ring) { addOverlay(ring, 0x2e7d32, f.properties, true); });
+      });
+      if (data.lines) data.lines.features.forEach(function (f) {
+        var col = f.properties.kind === 'river' ? 0x2563eb : 0xb45309;
+        eachLine(f.geometry, function (line) { addOverlay(line, col, f.properties, false); });
+      });
       var renderer = new THREE.WebGLRenderer({ antialias: true });
       renderer.setPixelRatio(Math.min(2, window.devicePixelRatio || 1));
       view.appendChild(renderer.domElement);
@@ -244,6 +299,11 @@
         var ex = parseFloat(slider.value);
         mesh.scale.y = ex;
         group.children.forEach(function (ch) { if (ch !== mesh && ch.geometry && ch.geometry.attributes.position && ch.material && ch.material.color && ch.material.color.getHex() === 0x8a7a68) ch.scale.y = ex; });
+        overlayLines.forEach(function (ln) {
+          var arr = ln.geometry.attributes.position.array;
+          ln.userData.heights.forEach(function (h, i) { arr[i * 3 + 1] = h * ex + 0.03; });
+          ln.geometry.attributes.position.needsUpdate = true;
+        });
         dots.forEach(function (d) {
           d.dot.position.y = d.dot.userData.h * ex + d.dot.userData.r * 1.4;
           d.label.position.y = d.label.userData.h * ex + Math.max(0.5, widthKm * 0.03);
@@ -259,6 +319,10 @@
           d.label.material.opacity = st === 'active' ? 1 : st === 'preview' ? 0.6 : 0;
           var s = st === 'active' ? 1.7 : 1;
           d.dot.scale.set(s, s, s);
+        });
+        overlayLines.forEach(function (ln) {
+          var st = window.TWPlaceState(ln.userData.feat, t, dur(), showAll);
+          ln.material.opacity = st === 'hidden' ? 0 : st === 'preview' ? 0.5 : st === 'active' ? 1 : 0.55;
         });
       }
       slider.addEventListener('input', applyHeight);
@@ -296,7 +360,7 @@
         dist = Math.min(widthKm * 4, Math.max(widthKm * 0.35, dist * (e.deltaY > 0 ? 1.1 : 0.9)));
       }, { passive: false });
       resize(); applyHeight(); updateDots();
-      status.textContent = '拖曳旋轉、滾輪或雙指縮放。地名跟著旁白出現，紅色範圍是' + data.township + '。底圖 © OpenStreetMap contributors，高程 AWS Terrain Tiles。';
+      status.textContent = '拖曳旋轉、滾輪或雙指縮放。地名、綠色村里輪廓、藍色河流和棕色公路線跟著旁白出現，紅色範圍是' + data.township + '。底圖 © OpenStreetMap contributors，高程 AWS Terrain Tiles。';
       var running = true;
       details.addEventListener('toggle', function () { running = details.open; if (running) { resize(); loop(); } });
       function loop() {
