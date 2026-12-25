@@ -1,5 +1,21 @@
 [
  {
+  "audio": "episodes/004-taiping.mp3",
+  "county": "臺中市",
+  "date": "2026-12-25",
+  "duration": "約 9 分 41 秒",
+  "map": "episodes/004-taiping-map.png",
+  "no": 4,
+  "script": "episodes/004-taiping-script.txt",
+  "title": "為什麼太平區西邊住了二十萬人，東邊卻還是一整片山？",
+  "township": "太平區",
+  "places": "episodes/004-taiping-places.json",
+  "boundary": "episodes/004-taiping-boundary.geojson",
+  "durationSec": 580.8,
+  "villages": "episodes/004-taiping-villages.geojson",
+  "lines": "episodes/004-taiping-lines.geojson"
+ },
+ {
   "audio": "episodes/003-fuxing.mp3",
   "county": "彰化縣",
   "date": "2026-12-24",
