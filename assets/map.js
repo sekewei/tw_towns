@@ -51,6 +51,31 @@
       return;
     }
     var places = data.places;
+    // 河流／公路線條 + 村里輪廓（講稿順序）
+    var lineFeats = (data.lines && data.lines.features) || [];
+    var villageFeats = (data.villages && data.villages.features) || [];
+    var featureListEl = sec.querySelector('.featurelist');
+    var featureItems = [];
+    if (featureListEl) {
+      var all = lineFeats.map(function (f) {
+        return { name: f.properties.name, frac: f.properties.frac,
+                 tag: f.properties.kind === 'river' ? '河' : (f.properties.name.indexOf('鐵路') >= 0 ? '鐵路' : '路') };
+      }).concat(villageFeats.map(function (f) {
+        return { name: f.properties.name, frac: f.properties.frac, tag: '村' };
+      })).sort(function (a, b) { return (a.frac || 9) - (b.frac || 9); });
+      featureItems = all.map(function (p) {
+        var li = document.createElement('li');
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.textContent = p.tag + ' ' + p.name;
+        btn.title = '跳到提到這裡的地方';
+        btn.addEventListener('click', function () { seek(p); });
+        li.appendChild(btn);
+        featureListEl.appendChild(li);
+        li._feat = p;
+        return li;
+      });
+    }
     // 地名清單（講稿順序）
     var items = places.map(function (p, i) {
       var li = document.createElement('li');
@@ -82,6 +107,31 @@
         }).addTo(map);
         bounds = layer.getBounds();
       }
+      // 村里透明輪廓（綠）與河流（藍）／公路（棕）線條，隨旁白亮暗
+      function featStyle(f, st) {
+        var p = f.properties;
+        if (st === 'hidden') return { opacity: 0, fillOpacity: 0, weight: 1 };
+        if (p.kind === 'river') return { color: '#2563eb', weight: st === 'active' ? 6 : 3.5,
+          opacity: st === 'preview' ? 0.45 : st === 'active' ? 1 : 0.5, fillOpacity: 0 };
+        if (p.kind === 'road') return { color: p.name.indexOf('鐵路') >= 0 ? '#555555' : '#b45309',
+          weight: st === 'active' ? 6 : 3.5, dashArray: p.name.indexOf('鐵路') >= 0 ? '6 5' : null,
+          opacity: st === 'preview' ? 0.45 : st === 'active' ? 1 : 0.5, fillOpacity: 0 };
+        return { color: '#2e7d32', weight: st === 'active' ? 3.5 : 1.8,
+          opacity: st === 'preview' ? 0.5 : st === 'active' ? 1 : 0.55,
+          fillColor: '#2e7d32', fillOpacity: st === 'preview' ? 0.07 : st === 'active' ? 0.24 : 0.11 };
+      }
+      var featLayers = [];
+      function addFeats(feats) {
+        feats.forEach(function (f) {
+          var layer = L.geoJSON(f, { style: featStyle(f, 'hidden') });
+          layer.bindTooltip(f.properties.name, { sticky: true });
+          layer.on('click', function () { seek(f.properties); });
+          layer.addTo(map);
+          featLayers.push({ f: f, layer: layer });
+        });
+      }
+      addFeats(villageFeats);
+      addFeats(lineFeats);
       var markers = places.map(function (p, i) {
         var icon = L.divIcon({
           className: 'pinwrap',
@@ -116,6 +166,14 @@
           items[i].className = 'pl-' + st;
           if (st === 'active') nowName = p.name;
           else if (st === 'preview' && !nowName) nowName = '快提到：' + p.name;
+        });
+        featLayers.forEach(function (fl) {
+          var st = window.TWPlaceState(fl.f.properties, t, d, showAll);
+          fl.layer.setStyle(featStyle(fl.f, st));
+          if (st === 'active') nowName = fl.f.properties.name;
+        });
+        featureItems.forEach(function (li) {
+          li.className = 'pl-' + window.TWPlaceState(li._feat, t, d, showAll);
         });
         statusEl.textContent = showAll ? '全部顯示中' : (nowName ? '現在提到：' + nowName : '按播放，地名會跟著旁白出現');
       }
