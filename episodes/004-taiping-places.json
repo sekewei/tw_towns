@@ -1,0 +1,435 @@
+{
+ "episode": 4,
+ "county": "臺中市",
+ "township": "太平區",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "太平區（舊稱鳥榕頭／鳥銃頭／大平）",
+   "lat": 24.1265,
+   "lng": 120.7185,
+   "frac": 0.003,
+   "source": "Nominatim"
+  },
+  {
+   "name": "東區",
+   "lat": 24.1408,
+   "lng": 120.6952,
+   "frac": 0.0175,
+   "source": "boundary centroid"
+  },
+  {
+   "name": "北屯區",
+   "lat": 24.18,
+   "lng": 120.72,
+   "frac": 0.0185,
+   "source": "boundary centroid approx"
+  },
+  {
+   "name": "大里區",
+   "lat": 24.0976,
+   "lng": 120.6917,
+   "frac": 0.0211,
+   "source": "boundary centroid"
+  },
+  {
+   "name": "霧峰區",
+   "lat": 24.055,
+   "lng": 120.71,
+   "frac": 0.0225,
+   "source": "boundary centroid approx"
+  },
+  {
+   "name": "新社區",
+   "lat": 24.1776,
+   "lng": 120.831,
+   "frac": 0.0251,
+   "source": "boundary centroid"
+  },
+  {
+   "name": "南投縣國姓鄉",
+   "lat": 24.06,
+   "lng": 120.862,
+   "frac": 0.0297,
+   "source": "approx"
+  },
+  {
+   "name": "大橫屏山",
+   "lat": 24.0749,
+   "lng": 120.8289,
+   "frac": 0.0879,
+   "source": "Nominatim"
+  },
+  {
+   "name": "三汀山",
+   "lat": 24.139,
+   "lng": 120.7526,
+   "frac": 0.1034,
+   "source": "Nominatim"
+  },
+  {
+   "name": "臺中盆地",
+   "lat": 24.128,
+   "lng": 120.702,
+   "frac": 0.1169,
+   "source": "approx"
+  },
+  {
+   "name": "旱溪",
+   "lat": 24.1673,
+   "lng": 120.7061,
+   "frac": 0.1493,
+   "source": "OSM waterway geometry"
+  },
+  {
+   "name": "大坑溪",
+   "lat": 24.161,
+   "lng": 120.732,
+   "frac": 0.1503,
+   "source": "OSM waterway geometry approx"
+  },
+  {
+   "name": "廍子溪",
+   "lat": 24.1622,
+   "lng": 120.7491,
+   "frac": 0.1516,
+   "source": "OSM waterway geometry"
+  },
+  {
+   "name": "頭汴坑溪",
+   "lat": 24.1059,
+   "lng": 120.7684,
+   "frac": 0.153,
+   "source": "OSM waterway geometry"
+  },
+  {
+   "name": "草湖溪",
+   "lat": 24.0809,
+   "lng": 120.771,
+   "frac": 0.1546,
+   "source": "OSM waterway geometry"
+  },
+  {
+   "name": "大里溪",
+   "lat": 24.1108,
+   "lng": 120.6988,
+   "frac": 0.1619,
+   "source": "OSM waterway geometry"
+  },
+  {
+   "name": "烏溪（往西）",
+   "lat": 24.075,
+   "lng": 120.665,
+   "frac": 0.1682,
+   "source": "approx"
+  },
+  {
+   "name": "中山路",
+   "lat": 24.143,
+   "lng": 120.7305,
+   "frac": 0.2164,
+   "source": "approx"
+  },
+  {
+   "name": "環中東路",
+   "lat": 24.148,
+   "lng": 120.706,
+   "frac": 0.2177,
+   "source": "approx"
+  },
+  {
+   "name": "新高里",
+   "lat": 24.1535,
+   "lng": 120.7147,
+   "frac": 0.225,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "黃竹里",
+   "lat": 24.0761,
+   "lng": 120.7762,
+   "frac": 0.2316,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "新城里",
+   "lat": 24.1529,
+   "lng": 120.7174,
+   "frac": 0.2382,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "車籠埔",
+   "lat": 24.1096,
+   "lng": 120.7318,
+   "frac": 0.3657,
+   "source": "Nominatim approx"
+  },
+  {
+   "name": "臺中市區（往西）",
+   "lat": 24.145,
+   "lng": 120.672,
+   "frac": 0.3809,
+   "source": "approx"
+  },
+  {
+   "name": "頭汴里",
+   "lat": 24.1382,
+   "lng": 120.7892,
+   "frac": 0.4348,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "東汴里",
+   "lat": 24.1069,
+   "lng": 120.8032,
+   "frac": 0.4361,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "坪林里",
+   "lat": 24.1474,
+   "lng": 120.7427,
+   "frac": 0.4417,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "坪林新村",
+   "lat": 24.15,
+   "lng": 120.74,
+   "frac": 0.4473,
+   "source": "approx"
+  },
+  {
+   "name": "光華里",
+   "lat": 24.1555,
+   "lng": 120.732,
+   "frac": 0.4503,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "中山里",
+   "lat": 24.1478,
+   "lng": 120.7271,
+   "frac": 0.4529,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "福隆里",
+   "lat": 24.1224,
+   "lng": 120.7405,
+   "frac": 0.477,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "頭汴坑休閒農業區",
+   "lat": 24.13,
+   "lng": 120.785,
+   "frac": 0.5368,
+   "source": "approx"
+  },
+  {
+   "name": "太平買菸場",
+   "lat": 24.1342,
+   "lng": 120.7244,
+   "frac": 0.5428,
+   "source": "Nominatim"
+  },
+  {
+   "name": "太平工業區",
+   "lat": 24.1249,
+   "lng": 120.7279,
+   "frac": 0.5728,
+   "source": "Nominatim"
+  },
+  {
+   "name": "大里工業區",
+   "lat": 24.1016,
+   "lng": 120.7139,
+   "frac": 0.5748,
+   "source": "Nominatim"
+  },
+  {
+   "name": "太平產業園區",
+   "lat": 24.1004,
+   "lng": 120.727,
+   "frac": 0.5999,
+   "source": "Nominatim"
+  },
+  {
+   "name": "樹孝路",
+   "lat": 24.1496,
+   "lng": 120.7159,
+   "frac": 0.626,
+   "source": "Nominatim approx"
+  },
+  {
+   "name": "中興路",
+   "lat": 24.124,
+   "lng": 120.72,
+   "frac": 0.63,
+   "source": "approx"
+  },
+  {
+   "name": "太平路",
+   "lat": 24.122,
+   "lng": 120.712,
+   "frac": 0.6313,
+   "source": "approx"
+  },
+  {
+   "name": "台七十四線快速公路",
+   "lat": 24.152,
+   "lng": 120.705,
+   "frac": 0.6838,
+   "source": "OSM highway geometry approx"
+  },
+  {
+   "name": "新光重劃區",
+   "lat": 24.158,
+   "lng": 120.712,
+   "frac": 0.6878,
+   "source": "approx"
+  },
+  {
+   "name": "車籠埔斷層",
+   "lat": 24.118,
+   "lng": 120.738,
+   "frac": 0.7136,
+   "source": "approx"
+  },
+  {
+   "name": "光興路",
+   "lat": 24.12,
+   "lng": 120.736,
+   "frac": 0.7222,
+   "source": "approx"
+  },
+  {
+   "name": "冬瓜山",
+   "lat": 24.1205,
+   "lng": 120.7337,
+   "frac": 0.7261,
+   "source": "Nominatim"
+  },
+  {
+   "name": "太平九二一震災紀念公園",
+   "lat": 24.1154,
+   "lng": 120.7234,
+   "frac": 0.745,
+   "source": "Nominatim"
+  },
+  {
+   "name": "興隆里",
+   "lat": 24.1146,
+   "lng": 120.7415,
+   "frac": 0.7489,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "大茅埔斷層帶",
+   "lat": 24.095,
+   "lng": 120.8,
+   "frac": 0.7595,
+   "source": "approx"
+  },
+  {
+   "name": "太平交流道",
+   "lat": 24.155,
+   "lng": 120.707,
+   "frac": 0.7945,
+   "source": "approx"
+  },
+  {
+   "name": "市道一百二十九號",
+   "lat": 24.115,
+   "lng": 120.735,
+   "frac": 0.8015,
+   "source": "OSM highway geometry approx"
+  },
+  {
+   "name": "市道一百三十六號長龍路",
+   "lat": 24.098,
+   "lng": 120.8076,
+   "frac": 0.8084,
+   "source": "OSM highway geometry"
+  },
+  {
+   "name": "一江橋",
+   "lat": 24.1323,
+   "lng": 120.737,
+   "frac": 0.8147,
+   "source": "Nominatim"
+  },
+  {
+   "name": "龜溝（台十四線）",
+   "lat": 24.0246,
+   "lng": 120.8266,
+   "frac": 0.8272,
+   "source": "Nominatim"
+  },
+  {
+   "name": "坪林森林公園",
+   "lat": 24.1486,
+   "lng": 120.7304,
+   "frac": 0.8632,
+   "source": "Nominatim"
+  },
+  {
+   "name": "馬卡龍公園",
+   "lat": 24.1472,
+   "lng": 120.7127,
+   "frac": 0.8655,
+   "source": "Nominatim"
+  },
+  {
+   "name": "國立勤益科技大學",
+   "lat": 24.1453,
+   "lng": 120.7301,
+   "frac": 0.8675,
+   "source": "Nominatim"
+  },
+  {
+   "name": "屯區藝文中心",
+   "lat": 24.1563,
+   "lng": 120.7336,
+   "frac": 0.8705,
+   "source": "Nominatim"
+  },
+  {
+   "name": "頭汴坑蝙蝠洞",
+   "lat": 24.108,
+   "lng": 120.7801,
+   "frac": 0.8788,
+   "source": "Nominatim"
+  },
+  {
+   "name": "酒桶山",
+   "lat": 24.14,
+   "lng": 120.814,
+   "frac": 0.8801,
+   "source": "Nominatim approx"
+  },
+  {
+   "name": "赤崁頂",
+   "lat": 24.086,
+   "lng": 120.8182,
+   "frac": 0.8814,
+   "source": "Nominatim"
+  },
+  {
+   "name": "護國清涼寺",
+   "lat": 24.1073,
+   "lng": 120.7768,
+   "frac": 0.884,
+   "source": "Nominatim"
+  },
+  {
+   "name": "黃竹坑",
+   "lat": 24.0894,
+   "lng": 120.7496,
+   "frac": 0.8887,
+   "source": "Nominatim"
+  }
+ ]
+}
