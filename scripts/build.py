@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""從 episodes.json + episodes/*-script.txt + *-places.json + *-boundary.geojson 產生 index.html。
-新增一集：把 mp3/map/script/places/boundary 放進 episodes/，在 episodes.json 最前面加一筆
-（含 places、boundary、durationSec），跑 python3 scripts/build.py，再 push。
-places.json 格式見 README.md；沒有 places 的集數只顯示靜態地理位置圖。"""
+"""從 episodes.json + episodes/*-script.txt + *-places.json + *-boundary.geojson
++ *-villages.geojson + *-lines.geojson 產生 index.html。
+新增一集：把 mp3/map/script/places/boundary/villages/lines 放進 episodes/，在 episodes.json
+最前面加一筆（含 places、boundary、villages、lines、durationSec），跑 python3 scripts/build.py，再 push。
+資料格式見 README.md；沒有 places 的集數只顯示靜態地理位置圖。"""
 import html, json, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 eps = json.loads((root / "episodes.json").read_text(encoding="utf-8"))
@@ -17,7 +18,12 @@ for e in eps:
         boundary = None
         if e.get("boundary") and (root / e["boundary"]).exists():
             boundary = json.loads((root / e["boundary"]).read_text(encoding="utf-8"))
+        def load_geo(key):
+            if e.get(key) and (root / e[key]).exists():
+                return json.loads((root / e[key]).read_text(encoding="utf-8"))
+            return None
         data = {"places": places, "boundary": boundary,
+                "villages": load_geo("villages"), "lines": load_geo("lines"),
                 "durationSec": e.get("durationSec"), "township": e["township"]}
         data_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
         dyn = f"""
@@ -25,8 +31,13 @@ for e in eps:
     <div class="maphead"><strong>動態地圖</strong><span class="nowplace">按播放，地名會跟著旁白出現</span>
     <label class="alltoggle"><input type="checkbox" class="showall"> 全部顯示</label></div>
     <div class="mapbox"></div>
+    <p class="maplegend"><span class="lg lg-town"></span>{html.escape(e['township'])}範圍
+    <span class="lg lg-village"></span>村里輪廓
+    <span class="lg lg-river"></span>河流
+    <span class="lg lg-road"></span>公路</p>
     <ol class="placelist"></ol>
-    <p class="mapnote">紅色半透明是{html.escape(e['township'])}範圍。地名快被提到時先淡淡出現，提到時變亮，之後變暗留著；點地名或編號可以跳到那一段。出現時間用講稿位置估計，不是逐字對時。標記位置為近似，尚未逐點驗證對位。底圖 © OpenStreetMap contributors。</p>
+    <ol class="placelist featurelist"></ol>
+    <p class="mapnote">紅色半透明是{html.escape(e['township'])}範圍，綠色半透明是講稿提到的村里輪廓，藍線是河流、棕線是公路（線條為 OpenStreetMap 幾何）。地名、村里和線條快被提到時先淡淡出現，提到時變亮，之後變暗留著；點地名、清單或線條可以跳到那一段。出現時間用講稿位置估計，不是逐字對時。標記位置為近似，尚未逐點驗證對位。底圖 © OpenStreetMap contributors。</p>
   </section>
   <details class="terrain" data-ep="{e['no']}">
     <summary>3D 地形圖（點開載入）</summary>
@@ -94,6 +105,12 @@ details summary{{cursor:pointer;font-weight:600;color:#1d4e4a}}
 .placelist li.pl-preview button{{opacity:.7;border-color:#e08a76}}
 .placelist li.pl-active button{{background:#c8432b;color:#fff;border-color:#c8432b;font-weight:700}}
 .placelist li.pl-past button{{opacity:.6}}
+.maplegend{{font-size:.85rem;color:#444;margin:8px 0 0;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}}
+.lg{{display:inline-block;width:22px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:4px}}
+.lg-town{{background:rgba(200,67,43,.25);border:2px solid #c8432b}}
+.lg-village{{background:rgba(46,125,50,.2);border:2px solid #2e7d32}}
+.lg-river{{background:none;border:none;border-top:4px solid #2563eb;height:0}}
+.lg-road{{background:none;border:none;border-top:4px solid #b45309;height:0}}
 details.terrain{{margin:14px 0}}
 .t3dview{{border-radius:10px;overflow:hidden;background:#dfe9ec;min-height:60px}}
 .t3dview canvas{{display:block;width:100%}}
