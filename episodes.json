@@ -1,5 +1,21 @@
 [
  {
+  "audio": "episodes/005-zhushan.mp3",
+  "county": "南投縣",
+  "date": "2026-12-26",
+  "duration": "約 9 分 30 秒",
+  "map": "episodes/005-zhushan-map.png",
+  "no": 5,
+  "script": "episodes/005-zhushan-script.txt",
+  "title": "為什麼竹山鎮面積是台灣第二大的鎮，卻只住五萬人，還曾經是雲林縣城？",
+  "township": "竹山鎮",
+  "places": "episodes/005-zhushan-places.json",
+  "boundary": "episodes/005-zhushan-boundary.geojson",
+  "durationSec": 570.2,
+  "villages": "episodes/005-zhushan-villages.geojson",
+  "lines": "episodes/005-zhushan-lines.geojson"
+ },
+ {
   "audio": "episodes/004-taiping.mp3",
   "county": "臺中市",
   "date": "2026-12-25",
