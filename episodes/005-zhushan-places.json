@@ -1,0 +1,302 @@
+{
+ "episode": 5,
+ "county": "南投縣",
+ "township": "竹山鎮",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "竹山鎮（舊稱林圯埔／沙連堡）",
+   "lat": 23.75797,
+   "lng": 120.67277,
+   "frac": 0.0031,
+   "source": "Nominatim"
+  },
+  {
+   "name": "名間鄉",
+   "lat": 23.84576,
+   "lng": 120.67639,
+   "frac": 0.0201,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "集集鎮",
+   "lat": 23.83758,
+   "lng": 120.78654,
+   "frac": 0.0215,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "鹿谷鄉",
+   "lat": 23.73351,
+   "lng": 120.77729,
+   "frac": 0.0239,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "彰化縣二水鄉",
+   "lat": 23.81376,
+   "lng": 120.63288,
+   "frac": 0.0302,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "雲林縣林內鄉",
+   "lat": 23.75225,
+   "lng": 120.61329,
+   "frac": 0.0326,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "斗六市",
+   "lat": 23.70528,
+   "lng": 120.57182,
+   "frac": 0.034,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "雲林縣古坑鄉",
+   "lat": 23.63313,
+   "lng": 120.62105,
+   "frac": 0.0374,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "濁水溪",
+   "lat": 23.812,
+   "lng": 120.64,
+   "frac": 0.079,
+   "source": "OSM waterway geometry point"
+  },
+  {
+   "name": "清水溪",
+   "lat": 23.68,
+   "lng": 120.645,
+   "frac": 0.0811,
+   "source": "OSM waterway geometry point"
+  },
+  {
+   "name": "大鞍里（大鞍竹海）",
+   "lat": 23.65832,
+   "lng": 120.75958,
+   "frac": 0.0988,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "杉林溪",
+   "lat": 23.6302,
+   "lng": 120.80415,
+   "frac": 0.1064,
+   "source": "Nominatim"
+  },
+  {
+   "name": "延和里",
+   "lat": 23.7624,
+   "lng": 120.69137,
+   "frac": 0.1199,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "竹圍里（竹圍仔庄舊地）",
+   "lat": 23.76142,
+   "lng": 120.67677,
+   "frac": 0.1792,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "延平里（舊稱東埔蚋）",
+   "lat": 23.77636,
+   "lng": 120.72022,
+   "frac": 0.1882,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "中央里",
+   "lat": 23.81147,
+   "lng": 120.73845,
+   "frac": 0.2062,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "富州里",
+   "lat": 23.81211,
+   "lng": 120.74846,
+   "frac": 0.2076,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "雲林里（清代雲林縣治）",
+   "lat": 23.75783,
+   "lng": 120.67633,
+   "frac": 0.2641,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "竹山連興宮",
+   "lat": 23.75633,
+   "lng": 120.68527,
+   "frac": 0.2912,
+   "source": "Nominatim"
+  },
+  {
+   "name": "竹山文化園區",
+   "lat": 23.74738,
+   "lng": 120.67994,
+   "frac": 0.3615,
+   "source": "Nominatim"
+  },
+  {
+   "name": "紫南宮",
+   "lat": 23.81715,
+   "lng": 120.72251,
+   "frac": 0.4586,
+   "source": "Nominatim"
+  },
+  {
+   "name": "社寮里",
+   "lat": 23.81623,
+   "lng": 120.71967,
+   "frac": 0.4801,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "集山路（台三線／台三丙線）",
+   "lat": 23.785,
+   "lng": 120.715,
+   "frac": 0.4835,
+   "source": "OSM highway geometry point"
+  },
+  {
+   "name": "溪頭（鹿谷鄉）",
+   "lat": 23.67765,
+   "lng": 120.79364,
+   "frac": 0.4915,
+   "source": "Nominatim"
+  },
+  {
+   "name": "車籠埔斷層保存園區",
+   "lat": 23.79433,
+   "lng": 120.71138,
+   "frac": 0.5605,
+   "source": "Nominatim"
+  },
+  {
+   "name": "林內車站",
+   "lat": 23.75977,
+   "lng": 120.61456,
+   "frac": 0.6052,
+   "source": "Nominatim"
+  },
+  {
+   "name": "竹山交流道（國道三號）",
+   "lat": 23.79266,
+   "lng": 120.70353,
+   "frac": 0.6128,
+   "source": "Nominatim"
+  },
+  {
+   "name": "南雲交流道",
+   "lat": 23.77487,
+   "lng": 120.66341,
+   "frac": 0.6149,
+   "source": "Nominatim"
+  },
+  {
+   "name": "縣道一百五十一線",
+   "lat": 23.72,
+   "lng": 120.73,
+   "frac": 0.625,
+   "source": "OSM highway geometry point"
+  },
+  {
+   "name": "竹山里",
+   "lat": 23.75808,
+   "lng": 120.68456,
+   "frac": 0.6849,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "中山里",
+   "lat": 23.75196,
+   "lng": 120.67936,
+   "frac": 0.6877,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "硘磘里",
+   "lat": 23.74164,
+   "lng": 120.67733,
+   "frac": 0.6891,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "延祥里",
+   "lat": 23.76071,
+   "lng": 120.70108,
+   "frac": 0.7023,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "山崇里",
+   "lat": 23.80192,
+   "lng": 120.72019,
+   "frac": 0.7158,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "瑞竹里",
+   "lat": 23.642,
+   "lng": 120.6833,
+   "frac": 0.7265,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "桶頭里",
+   "lat": 23.63544,
+   "lng": 120.6558,
+   "frac": 0.7279,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "福興里",
+   "lat": 23.70694,
+   "lng": 120.66849,
+   "frac": 0.7293,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "鯉魚里",
+   "lat": 23.69857,
+   "lng": 120.65149,
+   "frac": 0.7307,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "田子里",
+   "lat": 23.70842,
+   "lng": 120.69589,
+   "frac": 0.7321,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "坪頂里",
+   "lat": 23.6788,
+   "lng": 120.69328,
+   "frac": 0.7334,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "竹山隆恩圳隧渠",
+   "lat": 23.8161,
+   "lng": 120.76196,
+   "frac": 0.7674,
+   "source": "Nominatim"
+  },
+  {
+   "name": "永濟義渡碑",
+   "lat": 23.81697,
+   "lng": 120.72282,
+   "frac": 0.7754,
+   "source": "Nominatim"
+  }
+ ]
+}
