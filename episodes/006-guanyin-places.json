@@ -1,0 +1,337 @@
+{
+ "episode": 6,
+ "county": "桃園市",
+ "township": "觀音區",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "觀音區（舊稱石觀音庄／觀音庄／觀音鄉）",
+   "lat": 25.01956,
+   "lng": 121.11409,
+   "frac": 0.0032,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "大園區",
+   "lat": 25.04756,
+   "lng": 121.21403,
+   "frac": 0.0196,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "中壢區",
+   "lat": 24.9885,
+   "lng": 121.21085,
+   "frac": 0.0224,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "新屋區",
+   "lat": 24.9695,
+   "lng": 121.07402,
+   "frac": 0.0249,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "台灣海峽",
+   "lat": 25.03,
+   "lng": 121.005,
+   "frac": 0.0273,
+   "source": "sea label point west of coast"
+  },
+  {
+   "name": "大潭發電廠",
+   "lat": 25.02804,
+   "lng": 121.04017,
+   "frac": 0.0698,
+   "source": "Nominatim"
+  },
+  {
+   "name": "富林溪",
+   "lat": 25.055,
+   "lng": 121.125,
+   "frac": 0.1112,
+   "source": "OSM waterway geometry point"
+  },
+  {
+   "name": "大堀溪",
+   "lat": 25.03,
+   "lng": 121.115,
+   "frac": 0.1126,
+   "source": "OSM waterway geometry point"
+  },
+  {
+   "name": "觀音溪",
+   "lat": 25.02437,
+   "lng": 121.09041,
+   "frac": 0.114,
+   "source": "OSM waterway geometry point"
+  },
+  {
+   "name": "新屋溪",
+   "lat": 24.98815,
+   "lng": 121.09616,
+   "frac": 0.1154,
+   "source": "OSM waterway geometry point"
+  },
+  {
+   "name": "樹林里（草漯遺址）",
+   "lat": 25.05662,
+   "lng": 121.11953,
+   "frac": 0.1694,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "草漯里",
+   "lat": 25.06024,
+   "lng": 121.13175,
+   "frac": 0.2188,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "草新里",
+   "lat": 25.03915,
+   "lng": 121.14318,
+   "frac": 0.2202,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "富林里",
+   "lat": 25.04207,
+   "lng": 121.12071,
+   "frac": 0.223,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "塔腳里",
+   "lat": 25.04224,
+   "lng": 121.15571,
+   "frac": 0.2244,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "保障里",
+   "lat": 25.06397,
+   "lng": 121.14818,
+   "frac": 0.2258,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "觀音里",
+   "lat": 25.0362,
+   "lng": 121.07619,
+   "frac": 0.2307,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "白玉里（白玉藻礁）",
+   "lat": 25.04867,
+   "lng": 121.08861,
+   "frac": 0.2321,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "大潭里（大潭藻礁）",
+   "lat": 25.0319,
+   "lng": 121.05861,
+   "frac": 0.2335,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "保生里",
+   "lat": 25.01552,
+   "lng": 121.05403,
+   "frac": 0.2349,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "武威里",
+   "lat": 25.02506,
+   "lng": 121.07424,
+   "frac": 0.2363,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "三和里",
+   "lat": 25.0173,
+   "lng": 121.08577,
+   "frac": 0.2377,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "坑尾里",
+   "lat": 25.01482,
+   "lng": 121.1003,
+   "frac": 0.2391,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "廣興里",
+   "lat": 25.03668,
+   "lng": 121.09927,
+   "frac": 0.2405,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "新興里",
+   "lat": 25.00514,
+   "lng": 121.09408,
+   "frac": 0.2419,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "新坡里",
+   "lat": 25.02274,
+   "lng": 121.13368,
+   "frac": 0.2447,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "廣福里",
+   "lat": 25.02267,
+   "lng": 121.15244,
+   "frac": 0.2461,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "大同里",
+   "lat": 25.00823,
+   "lng": 121.14015,
+   "frac": 0.2475,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "大堀里（蓮田）",
+   "lat": 25.00433,
+   "lng": 121.13038,
+   "frac": 0.2489,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "崙坪里",
+   "lat": 24.99552,
+   "lng": 121.15657,
+   "frac": 0.2504,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "金湖里",
+   "lat": 25.01919,
+   "lng": 121.11298,
+   "frac": 0.2518,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "藍埔里（蓮田）",
+   "lat": 25.00311,
+   "lng": 121.11534,
+   "frac": 0.2532,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "上大里",
+   "lat": 24.986,
+   "lng": 121.14492,
+   "frac": 0.2546,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "富源里",
+   "lat": 24.97977,
+   "lng": 121.13979,
+   "frac": 0.256,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "甘泉寺（舊稱福龍山寺）",
+   "lat": 25.03699,
+   "lng": 121.08169,
+   "frac": 0.304,
+   "source": "Nominatim"
+  },
+  {
+   "name": "草漯沙丘",
+   "lat": 25.0742,
+   "lng": 121.12928,
+   "frac": 0.4579,
+   "source": "Nominatim"
+  },
+  {
+   "name": "老街溪口",
+   "lat": 25.08596,
+   "lng": 121.1722,
+   "frac": 0.4621,
+   "source": "OSM waterway geometry westmost point"
+  },
+  {
+   "name": "白沙岬燈塔",
+   "lat": 25.04131,
+   "lng": 121.07629,
+   "frac": 0.4828,
+   "source": "Nominatim"
+  },
+  {
+   "name": "桃園觀新藻礁保護區",
+   "lat": 25.01455,
+   "lng": 121.02696,
+   "frac": 0.4965,
+   "source": "Nominatim"
+  },
+  {
+   "name": "觀音工業區",
+   "lat": 25.0551,
+   "lng": 121.11672,
+   "frac": 0.5617,
+   "source": "Nominatim"
+  },
+  {
+   "name": "桃園科技工業區",
+   "lat": 25.05109,
+   "lng": 121.08935,
+   "frac": 0.5852,
+   "source": "Nominatim"
+  },
+  {
+   "name": "台六十一線西濱快速公路",
+   "lat": 25.05237,
+   "lng": 121.09067,
+   "frac": 0.6511,
+   "source": "OSM highway geometry point"
+  },
+  {
+   "name": "台六十六線",
+   "lat": 24.98978,
+   "lng": 121.11868,
+   "frac": 0.6553,
+   "source": "OSM highway geometry point"
+  },
+  {
+   "name": "台十五線",
+   "lat": 25.02436,
+   "lng": 121.0859,
+   "frac": 0.6627,
+   "source": "OSM highway geometry point"
+  },
+  {
+   "name": "觀塘工業港（三接）",
+   "lat": 25.03021,
+   "lng": 121.0374,
+   "frac": 0.702,
+   "source": "Nominatim"
+  },
+  {
+   "name": "觀音濱海遊憩區",
+   "lat": 25.04562,
+   "lng": 121.0751,
+   "frac": 0.7759,
+   "source": "Nominatim"
+  },
+  {
+   "name": "永安漁港（新屋區）",
+   "lat": 24.98913,
+   "lng": 121.01257,
+   "frac": 0.7987,
+   "source": "Nominatim"
+  }
+ ]
+}
