@@ -1,5 +1,21 @@
 [
  {
+  "audio": "episodes/006-guanyin.mp3",
+  "county": "桃園市",
+  "date": "2026-12-27",
+  "duration": "約 9 分 12 秒",
+  "map": "episodes/006-guanyin-map.png",
+  "no": 6,
+  "script": "episodes/006-guanyin-script.txt",
+  "title": "為什麼觀音區一邊是蓮花埤塘，一邊卻是全台最大的天然氣電廠？",
+  "township": "觀音區",
+  "places": "episodes/006-guanyin-places.json",
+  "boundary": "episodes/006-guanyin-boundary.geojson",
+  "durationSec": 552.08,
+  "villages": "episodes/006-guanyin-villages.geojson",
+  "lines": "episodes/006-guanyin-lines.geojson"
+ },
+ {
   "audio": "episodes/005-zhushan.mp3",
   "county": "南投縣",
   "date": "2026-12-26",
