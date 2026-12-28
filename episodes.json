@@ -1,5 +1,21 @@
 [
  {
+  "audio": "episodes/007-zhongzheng.mp3",
+  "county": "臺北市",
+  "date": "2026-12-28",
+  "duration": "約 9 分 19 秒",
+  "map": "episodes/007-zhongzheng-map.png",
+  "no": 7,
+  "script": "episodes/007-zhongzheng-script.txt",
+  "title": "為什麼中正區只有七點六平方公里，卻同時裝下總統府、臺北車站和一條新店溪？",
+  "township": "中正區",
+  "places": "episodes/007-zhongzheng-places.json",
+  "boundary": "episodes/007-zhongzheng-boundary.geojson",
+  "durationSec": 559.2,
+  "villages": "episodes/007-zhongzheng-villages.geojson",
+  "lines": "episodes/007-zhongzheng-lines.geojson"
+ },
+ {
   "audio": "episodes/006-guanyin.mp3",
   "county": "桃園市",
   "date": "2026-12-27",
