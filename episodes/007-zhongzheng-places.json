@@ -1,0 +1,428 @@
+{
+ "episode": 7,
+ "county": "臺北市",
+ "township": "中正區",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "中正區（原城中區／古亭區中段）",
+   "lat": 25.03039,
+   "lng": 121.52179,
+   "frac": 0.0031,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "總統府（原總督府）",
+   "lat": 25.04001,
+   "lng": 121.51199,
+   "frac": 0.0093,
+   "source": "Nominatim"
+  },
+  {
+   "name": "臺北車站",
+   "lat": 25.04772,
+   "lng": 121.51712,
+   "frac": 0.0107,
+   "source": "Nominatim"
+  },
+  {
+   "name": "新店溪",
+   "lat": 25.01584,
+   "lng": 121.52179,
+   "frac": 0.0131,
+   "source": "OSM waterway geometry point"
+  },
+  {
+   "name": "市民大道",
+   "lat": 25.049,
+   "lng": 121.53,
+   "frac": 0.0215,
+   "source": "road label point"
+  },
+  {
+   "name": "中山區",
+   "lat": 25.053,
+   "lng": 121.535,
+   "frac": 0.0232,
+   "source": "neighbour label point"
+  },
+  {
+   "name": "大同區",
+   "lat": 25.053,
+   "lng": 121.51,
+   "frac": 0.0246,
+   "source": "neighbour label point"
+  },
+  {
+   "name": "大安區",
+   "lat": 25.03,
+   "lng": 121.541,
+   "frac": 0.027,
+   "source": "neighbour label point"
+  },
+  {
+   "name": "中華路",
+   "lat": 25.025,
+   "lng": 121.5055,
+   "frac": 0.0298,
+   "source": "road label point"
+  },
+  {
+   "name": "萬華區",
+   "lat": 25.03,
+   "lng": 121.499,
+   "frac": 0.0311,
+   "source": "neighbour label point"
+  },
+  {
+   "name": "永和區",
+   "lat": 25.004,
+   "lng": 121.514,
+   "frac": 0.0363,
+   "source": "neighbour label point"
+  },
+  {
+   "name": "羅斯福路",
+   "lat": 25.02,
+   "lng": 121.527,
+   "frac": 0.1149,
+   "source": "road label point"
+  },
+  {
+   "name": "淡水河",
+   "lat": 25.04,
+   "lng": 121.494,
+   "frac": 0.1443,
+   "source": "river label point west"
+  },
+  {
+   "name": "艋舺",
+   "lat": 25.03344,
+   "lng": 121.49993,
+   "frac": 0.1481,
+   "source": "Nominatim"
+  },
+  {
+   "name": "大稻埕",
+   "lat": 25.05845,
+   "lng": 121.5119,
+   "frac": 0.1491,
+   "source": "Nominatim"
+  },
+  {
+   "name": "北門承恩門",
+   "lat": 25.04773,
+   "lng": 121.51122,
+   "frac": 0.2879,
+   "source": "Nominatim"
+  },
+  {
+   "name": "南門麗正門",
+   "lat": 25.03513,
+   "lng": 121.51502,
+   "frac": 0.29,
+   "source": "Nominatim"
+  },
+  {
+   "name": "小南門重熙門",
+   "lat": 25.03691,
+   "lng": 121.50809,
+   "frac": 0.292,
+   "source": "Nominatim"
+  },
+  {
+   "name": "東門景福門",
+   "lat": 25.03902,
+   "lng": 121.51768,
+   "frac": 0.2945,
+   "source": "Nominatim"
+  },
+  {
+   "name": "西門寶成門（已拆）",
+   "lat": 25.0422,
+   "lng": 121.5058,
+   "frac": 0.2993,
+   "source": "former gate label point"
+  },
+  {
+   "name": "中山堂（原布政使司衙門）",
+   "lat": 25.04327,
+   "lng": 121.50957,
+   "frac": 0.3118,
+   "source": "Nominatim"
+  },
+  {
+   "name": "水源里",
+   "lat": 25.01197,
+   "lng": 121.53314,
+   "frac": 0.3896,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "臺北自來水園區（水道水源地）",
+   "lat": 25.01338,
+   "lng": 121.53036,
+   "frac": 0.4,
+   "source": "Nominatim"
+  },
+  {
+   "name": "光復里",
+   "lat": 25.04586,
+   "lng": 121.51092,
+   "frac": 0.428,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "黎明里",
+   "lat": 25.04389,
+   "lng": 121.51691,
+   "frac": 0.4294,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "建國里",
+   "lat": 25.03829,
+   "lng": 121.51233,
+   "frac": 0.4308,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "南門里",
+   "lat": 25.03252,
+   "lng": 121.5095,
+   "frac": 0.4332,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "東門里",
+   "lat": 25.03708,
+   "lng": 121.52174,
+   "frac": 0.4346,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "河堤里",
+   "lat": 25.02126,
+   "lng": 121.52214,
+   "frac": 0.437,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "螢圃里",
+   "lat": 25.02486,
+   "lng": 121.51932,
+   "frac": 0.4384,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "廈安里",
+   "lat": 25.03127,
+   "lng": 121.50618,
+   "frac": 0.4398,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "林興里",
+   "lat": 25.01834,
+   "lng": 121.52582,
+   "frac": 0.4446,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "文盛里",
+   "lat": 25.01691,
+   "lng": 121.53101,
+   "frac": 0.446,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "富水里",
+   "lat": 25.01421,
+   "lng": 121.52853,
+   "frac": 0.4474,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "中正紀念堂",
+   "lat": 25.03458,
+   "lng": 121.52178,
+   "frac": 0.4737,
+   "source": "Nominatim"
+  },
+  {
+   "name": "行政院",
+   "lat": 25.04628,
+   "lng": 121.52099,
+   "frac": 0.5574,
+   "source": "Nominatim"
+  },
+  {
+   "name": "立法院",
+   "lat": 25.04365,
+   "lng": 121.52027,
+   "frac": 0.5588,
+   "source": "Nominatim"
+  },
+  {
+   "name": "司法院",
+   "lat": 25.03795,
+   "lng": 121.51228,
+   "frac": 0.5602,
+   "source": "Nominatim"
+  },
+  {
+   "name": "監察院",
+   "lat": 25.04489,
+   "lng": 121.52044,
+   "frac": 0.5616,
+   "source": "Nominatim"
+  },
+  {
+   "name": "教育部",
+   "lat": 25.04253,
+   "lng": 121.51917,
+   "frac": 0.5661,
+   "source": "Nominatim"
+  },
+  {
+   "name": "二二八和平公園",
+   "lat": 25.04162,
+   "lng": 121.51504,
+   "frac": 0.5948,
+   "source": "Nominatim"
+  },
+  {
+   "name": "國立臺灣博物館",
+   "lat": 25.04276,
+   "lng": 121.515,
+   "frac": 0.5976,
+   "source": "Nominatim"
+  },
+  {
+   "name": "國家圖書館",
+   "lat": 25.03762,
+   "lng": 121.51658,
+   "frac": 0.6003,
+   "source": "Nominatim"
+  },
+  {
+   "name": "國立歷史博物館",
+   "lat": 25.03154,
+   "lng": 121.51118,
+   "frac": 0.6024,
+   "source": "Nominatim"
+  },
+  {
+   "name": "臺北植物園",
+   "lat": 25.03218,
+   "lng": 121.50959,
+   "frac": 0.6052,
+   "source": "Nominatim"
+  },
+  {
+   "name": "建國中學",
+   "lat": 25.03034,
+   "lng": 121.51269,
+   "frac": 0.6436,
+   "source": "Nominatim"
+  },
+  {
+   "name": "北一女中",
+   "lat": 25.03789,
+   "lng": 121.51392,
+   "frac": 0.6453,
+   "source": "Nominatim"
+  },
+  {
+   "name": "成功中學",
+   "lat": 25.04286,
+   "lng": 121.52269,
+   "frac": 0.6471,
+   "source": "Nominatim"
+  },
+  {
+   "name": "臺大醫院",
+   "lat": 25.04165,
+   "lng": 121.51618,
+   "frac": 0.6502,
+   "source": "Nominatim"
+  },
+  {
+   "name": "臺北市立大學",
+   "lat": 25.03543,
+   "lng": 121.51374,
+   "frac": 0.6519,
+   "source": "Nominatim"
+  },
+  {
+   "name": "南陽街補習街",
+   "lat": 25.04445,
+   "lng": 121.5161,
+   "frac": 0.6581,
+   "source": "Nominatim"
+  },
+  {
+   "name": "重慶南路書店街",
+   "lat": 25.04289,
+   "lng": 121.51345,
+   "frac": 0.6606,
+   "source": "Nominatim"
+  },
+  {
+   "name": "華山1914文化創意產業園區",
+   "lat": 25.04461,
+   "lng": 121.52918,
+   "frac": 0.6976,
+   "source": "Nominatim"
+  },
+  {
+   "name": "古亭站",
+   "lat": 25.02678,
+   "lng": 121.52267,
+   "frac": 0.7609,
+   "source": "Nominatim"
+  },
+  {
+   "name": "公館站",
+   "lat": 25.01551,
+   "lng": 121.53374,
+   "frac": 0.7623,
+   "source": "Nominatim"
+  },
+  {
+   "name": "忠孝西路",
+   "lat": 25.04571,
+   "lng": 121.51949,
+   "frac": 0.7682,
+   "source": "Nominatim"
+  },
+  {
+   "name": "台一線",
+   "lat": 25.04808,
+   "lng": 121.50998,
+   "frac": 0.7699,
+   "source": "OSM highway geometry point"
+  },
+  {
+   "name": "台三線",
+   "lat": 25.03336,
+   "lng": 121.50526,
+   "frac": 0.774,
+   "source": "OSM highway geometry point"
+  },
+  {
+   "name": "中山南路",
+   "lat": 25.0367,
+   "lng": 121.51687,
+   "frac": 0.7754,
+   "source": "Nominatim"
+  },
+  {
+   "name": "台九線",
+   "lat": 25.02827,
+   "lng": 121.52144,
+   "frac": 0.7789,
+   "source": "OSM highway geometry point"
+  }
+ ]
+}
