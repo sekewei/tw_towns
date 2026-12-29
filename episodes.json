@@ -1,5 +1,21 @@
 [
  {
+  "audio": "episodes/008-zhongxi.mp3",
+  "county": "臺南市",
+  "date": "2026-12-29",
+  "duration": "約 9 分 38 秒",
+  "map": "episodes/008-zhongxi-map.png",
+  "no": 8,
+  "script": "episodes/008-zhongxi-script.txt",
+  "title": "為什麼中西區只有六點二六平方公里，半邊卻曾經是海？",
+  "township": "中西區",
+  "places": "episodes/008-zhongxi-places.json",
+  "boundary": "episodes/008-zhongxi-boundary.geojson",
+  "durationSec": 577.92,
+  "villages": "episodes/008-zhongxi-villages.geojson",
+  "lines": "episodes/008-zhongxi-lines.geojson"
+ },
+ {
   "audio": "episodes/007-zhongzheng.mp3",
   "county": "臺北市",
   "date": "2026-12-28",
