@@ -1,0 +1,295 @@
+{
+ "episode": 8,
+ "county": "臺南市",
+ "township": "中西區",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "中西區（原中區／西區）",
+   "lat": 22.995,
+   "lng": 120.196,
+   "frac": 0.0031,
+   "source": "township label point"
+  },
+  {
+   "name": "成功路",
+   "lat": 22.998,
+   "lng": 120.20776,
+   "frac": 0.0197,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "鹽水溪",
+   "lat": 23.00996,
+   "lng": 120.17272,
+   "frac": 0.0265,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "北區",
+   "lat": 23.00988,
+   "lng": 120.2108,
+   "frac": 0.0279,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "北門路",
+   "lat": 23.00453,
+   "lng": 120.21383,
+   "frac": 0.03,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "東區",
+   "lat": 22.995,
+   "lng": 120.216,
+   "frac": 0.034,
+   "source": "neighbour label point"
+  },
+  {
+   "name": "南區",
+   "lat": 22.9805,
+   "lng": 120.19,
+   "frac": 0.0402,
+   "source": "neighbour label point"
+  },
+  {
+   "name": "中華西路／台十七線",
+   "lat": 22.99776,
+   "lng": 120.18666,
+   "frac": 0.0422,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "安平區",
+   "lat": 22.99084,
+   "lng": 120.16221,
+   "frac": 0.0466,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "赤嵌里",
+   "lat": 22.99676,
+   "lng": 120.20516,
+   "frac": 0.082,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "五條港里",
+   "lat": 22.99777,
+   "lng": 120.19935,
+   "frac": 0.0834,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "臺南運河",
+   "lat": 22.9935,
+   "lng": 120.176,
+   "frac": 0.1457,
+   "source": "OSM waterway area label point"
+  },
+  {
+   "name": "臺南車站",
+   "lat": 22.99772,
+   "lng": 120.21193,
+   "frac": 0.176,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "湯德章紀念公園",
+   "lat": 22.99259,
+   "lng": 120.20506,
+   "frac": 0.1818,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "海安路",
+   "lat": 23.00389,
+   "lng": 120.19969,
+   "frac": 0.1852,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "赤崁樓（普羅民遮城）",
+   "lat": 22.99752,
+   "lng": 120.20227,
+   "frac": 0.2355,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "大井頭",
+   "lat": 22.99543,
+   "lng": 120.20168,
+   "frac": 0.2689,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "臺南孔子廟",
+   "lat": 22.99047,
+   "lng": 120.20409,
+   "frac": 0.3026,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "祀典武廟",
+   "lat": 22.99657,
+   "lng": 120.2021,
+   "frac": 0.3118,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "大天后宮",
+   "lat": 22.99654,
+   "lng": 120.20174,
+   "frac": 0.3148,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "延平郡王祠",
+   "lat": 22.98777,
+   "lng": 120.20762,
+   "frac": 0.3216,
+   "source": "Nominatim"
+  },
+  {
+   "name": "郡王里",
+   "lat": 22.98419,
+   "lng": 120.2078,
+   "frac": 0.3237,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "水仙宮",
+   "lat": 22.99677,
+   "lng": 120.1982,
+   "frac": 0.4173,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "永樂市場",
+   "lat": 22.99719,
+   "lng": 120.19862,
+   "frac": 0.421,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "神農街",
+   "lat": 22.99772,
+   "lng": 120.19601,
+   "frac": 0.4466,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "國華街",
+   "lat": 22.99296,
+   "lng": 120.1979,
+   "frac": 0.4479,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "西湖里",
+   "lat": 23.00234,
+   "lng": 120.18406,
+   "frac": 0.466,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "河樂廣場（原中國城）",
+   "lat": 22.99374,
+   "lng": 120.19335,
+   "frac": 0.5272,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "國立臺灣文學館（原臺南州廳）",
+   "lat": 22.99175,
+   "lng": 120.20439,
+   "frac": 0.6079,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "林百貨",
+   "lat": 22.99206,
+   "lng": 120.20224,
+   "frac": 0.6212,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "中正路（末廣町）",
+   "lat": 22.99393,
+   "lng": 120.19412,
+   "frac": 0.6225,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "西門路",
+   "lat": 22.98873,
+   "lng": 120.19743,
+   "frac": 0.6314,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "府前路",
+   "lat": 22.99013,
+   "lng": 120.19871,
+   "frac": 0.6327,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "淺草里",
+   "lat": 22.99572,
+   "lng": 120.19195,
+   "frac": 0.6715,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "湖美",
+   "lat": 23.00598,
+   "lng": 120.18775,
+   "frac": 0.7008,
+   "source": "Nominatim"
+  },
+  {
+   "name": "光賢里",
+   "lat": 23.00368,
+   "lng": 120.18865,
+   "frac": 0.7138,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "大涼里",
+   "lat": 22.99147,
+   "lng": 120.18873,
+   "frac": 0.7151,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "藥王里",
+   "lat": 22.99844,
+   "lng": 120.19244,
+   "frac": 0.7165,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "兌悅里",
+   "lat": 23.00129,
+   "lng": 120.19432,
+   "frac": 0.7178,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "小西門里",
+   "lat": 22.98591,
+   "lng": 120.19867,
+   "frac": 0.7321,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "國立臺南大學",
+   "lat": 22.98371,
+   "lng": 120.2074,
+   "frac": 0.791,
+   "source": "OSM named feature"
+  }
+ ]
+}
