@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>台灣鄉鎮地理人文 Podcast</title>
+  <link>https://sekewei.github.io/tw_towns/</link>
+  <description>每天一個台灣鄉鎮，從地圖看地理與人文。</description>
+  <language>zh-Hant-TW</language>
+  <item>
+    <title>第 9 集 基隆市中正區｜為什麼基隆中正區只有十點二一平方公里，轄區卻一路伸到台灣最北邊的彭佳嶼？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/009-keelung-zhongzheng/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/009-keelung-zhongzheng/</guid>
+    <pubDate>Wed, 30 Dec 2026 17:00:00 +0800</pubDate>
+    <description>基隆市中正區：為什麼基隆中正區只有十點二一平方公里，轄區卻一路伸到台灣最北邊的彭佳嶼？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/009-keelung-zhongzheng.mp3" length="8881892" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 8 集 臺南市中西區｜為什麼中西區只有六點二六平方公里，半邊卻曾經是海？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/008-zhongxi/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/008-zhongxi/</guid>
+    <pubDate>Tue, 29 Dec 2026 17:00:00 +0800</pubDate>
+    <description>臺南市中西區：為什麼中西區只有六點二六平方公里，半邊卻曾經是海？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/008-zhongxi.mp3" length="9267812" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 7 集 臺北市中正區｜為什麼中正區只有七點六平方公里，卻同時裝下總統府、臺北車站和一條新店溪？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/007-zhongzheng/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/007-zhongzheng/</guid>
+    <pubDate>Mon, 28 Dec 2026 17:00:00 +0800</pubDate>
+    <description>臺北市中正區：為什麼中正區只有七點六平方公里，卻同時裝下總統府、臺北車站和一條新店溪？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/007-zhongzheng.mp3" length="8968292" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 6 集 桃園市觀音區｜為什麼觀音區一邊是蓮花埤塘，一邊卻是全台最大的天然氣電廠？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/006-guanyin/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/006-guanyin/</guid>
+    <pubDate>Sun, 27 Dec 2026 17:00:00 +0800</pubDate>
+    <description>桃園市觀音區：為什麼觀音區一邊是蓮花埤塘，一邊卻是全台最大的天然氣電廠？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/006-guanyin.mp3" length="8854628" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 5 集 南投縣竹山鎮｜為什麼竹山鎮面積是台灣第二大的鎮，卻只住五萬人，還曾經是雲林縣城？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/005-zhushan/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/005-zhushan/</guid>
+    <pubDate>Sat, 26 Dec 2026 17:00:00 +0800</pubDate>
+    <description>南投縣竹山鎮：為什麼竹山鎮面積是台灣第二大的鎮，卻只住五萬人，還曾經是雲林縣城？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/005-zhushan.mp3" length="9144548" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 4 集 臺中市太平區｜為什麼太平區西邊住了二十萬人，東邊卻還是一整片山？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/004-taiping/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/004-taiping/</guid>
+    <pubDate>Fri, 25 Dec 2026 17:00:00 +0800</pubDate>
+    <description>臺中市太平區：為什麼太平區西邊住了二十萬人，東邊卻還是一整片山？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/004-taiping.mp3" length="9313892" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 3 集 彰化縣福興鄉｜為什麼福興鄉東邊種稻、西邊養牛，靠海那一塊還變成濕地？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/003-fuxing/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/003-fuxing/</guid>
+    <pubDate>Thu, 24 Dec 2026 17:00:00 +0800</pubDate>
+    <description>彰化縣福興鄉：為什麼福興鄉東邊種稻、西邊養牛，靠海那一塊還變成濕地？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/003-fuxing.mp3" length="9323108" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 2 集 花蓮縣秀林鄉｜為什麼台灣面積最大的秀林鄉，人卻只住在邊邊一小條？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/002-xiulin/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/002-xiulin/</guid>
+    <pubDate>Wed, 23 Dec 2026 17:00:00 +0800</pubDate>
+    <description>花蓮縣秀林鄉：為什麼台灣面積最大的秀林鄉，人卻只住在邊邊一小條？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/002-xiulin.mp3" length="8905700" type="audio/mpeg"/>
+  </item>
+  <item>
+    <title>第 1 集 屏東縣滿州鄉｜為什麼台灣最南邊的滿州鄉，人這麼少？</title>
+    <link>https://sekewei.github.io/tw_towns/ep/001-manzhou/</link>
+    <guid isPermaLink="true">https://sekewei.github.io/tw_towns/ep/001-manzhou/</guid>
+    <pubDate>Wed, 23 Dec 2026 17:00:00 +0800</pubDate>
+    <description>屏東縣滿州鄉：為什麼台灣最南邊的滿州鄉，人這麼少？</description>
+    <enclosure url="https://sekewei.github.io/tw_towns/episodes/001-manzhou.mp3" length="9006692" type="audio/mpeg"/>
+  </item>
+</channel>
+</rss>

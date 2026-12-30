@@ -3,7 +3,11 @@
 每天一個台灣鄉鎮，從地圖看地理與人文。靜態網站，部署在 GitHub Pages：
 https://sekewei.github.io/tw_towns/
 
-每集有：播放器、**動態地圖**（Leaflet + OpenStreetMap，地名、綠色村里透明
+首頁有搜尋輸入盒與全台地圖（已介紹鄉鎮以集數標記＋紅色範圍顯示，點標記
+或清單進該集；搜尋同時篩清單與地圖，網址帶 `?q=` 可分享搜尋結果）。
+每集有獨立頁 `ep/<slug>/`（例：https://sekewei.github.io/tw_towns/ep/001-manzhou/），
+供外部引用，頁內有「複製連結」與上一集／下一集；另有 `feed.xml`（RSS）
+與 `sitemap.xml`。每集頁有：播放器、**動態地圖**（Leaflet + OpenStreetMap，地名、綠色村里透明
 輪廓、藍色河流線、棕色公路線跟著旁白進度預告／亮起／變暗，可點地名、
 清單或線條跳段，有「全部顯示」和圖例）、**3D 地形圖**
 （three.js + AWS Terrain Tiles 高程 + OSM 貼圖，村里輪廓與河流／公路線
@@ -12,8 +16,11 @@ https://sekewei.github.io/tw_towns/
 
 ## 結構
 
-- `index.html` — 首頁（由 `scripts/build.py` 產生，不要直接手改）
-- `episodes.json` — 集數清單（最新在最前面）
+- `index.html` — 首頁：搜尋＋地圖＋清單（由 `scripts/build.py` 產生，不要直接手改）
+- `ep/<slug>/index.html` — 每集獨立頁（build 產生；slug = 音檔檔名去副檔名，
+  一經發布不要改，外部引用靠它）
+- `feed.xml`、`sitemap.xml` — RSS 與網站地圖（build 產生）
+- `episodes.json` — 集數清單（最新在最前面；build 會補 slug/url/lat/lng）
 - `episodes/` — 每集的 MP3、地理位置圖 PNG、講稿 TXT、地名資料、鄉鎮界線、
   村里輪廓、河流／公路線條
   - 命名：`NNN-<slug>.mp3`、`NNN-<slug>-map.png`、`NNN-<slug>-script.txt`、
@@ -22,7 +29,8 @@ https://sekewei.github.io/tw_towns/
 - `assets/map.js` — 動態地圖（Leaflet 由 CDN 載入，捲到該集才初始化）
 - `assets/terrain3d.js` — 3D 地形圖（three.js 由 CDN 載入，點開才初始化）
 - `scripts/build.py` — 從 `episodes.json`、講稿、places、boundary、villages、
-  lines 產生 `index.html`（這些資料會內嵌進 index.html，頁面不用再抓資料檔）
+  lines 產生首頁、每集獨立頁、feed.xml、sitemap.xml，並把 slug/url/lat/lng
+  補回 episodes.json（lat/lng 為鄉鎮最大陸塊形心）
 - `.github/workflows/deploy.yml` — push 到 `main` 時自動部署 GitHub Pages
 
 ## 地名資料格式（NNN-<slug>-places.json）
@@ -66,9 +74,10 @@ https://sekewei.github.io/tw_towns/
    audio、map、script、duration、places、boundary、villages、lines、
    durationSec）。
    `durationSec` 是 MP3 秒數（ffprobe 量），動態地圖估計時間要用。
-3. 跑 `python3 scripts/build.py` 重新產生 `index.html`。
-4. 把新檔案、`episodes.json`、`index.html` push 到 `main`，
-   GitHub Actions 會自動部署。
+3. 跑 `python3 scripts/build.py` 重新產生首頁、該集獨立頁、feed.xml、sitemap.xml。
+4. 把新檔案、`episodes.json`、`index.html`、`ep/<slug>/index.html`、
+   `feed.xml`、`sitemap.xml` push 到 `main`，GitHub Actions 會自動部署。
+   新集獨立連結就是 `https://sekewei.github.io/tw_towns/ep/<slug>/`。
 
 ## 注意
 

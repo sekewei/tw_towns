@@ -13,7 +13,11 @@
   "boundary": "episodes/009-keelung-zhongzheng-boundary.geojson",
   "durationSec": 553.8,
   "villages": "episodes/009-keelung-zhongzheng-villages.geojson",
-  "lines": "episodes/009-keelung-zhongzheng-lines.geojson"
+  "lines": "episodes/009-keelung-zhongzheng-lines.geojson",
+  "slug": "009-keelung-zhongzheng",
+  "url": "ep/009-keelung-zhongzheng/",
+  "lat": 25.14354,
+  "lng": 121.7763
  },
  {
   "audio": "episodes/008-zhongxi.mp3",
@@ -29,7 +33,11 @@
   "boundary": "episodes/008-zhongxi-boundary.geojson",
   "durationSec": 577.92,
   "villages": "episodes/008-zhongxi-villages.geojson",
-  "lines": "episodes/008-zhongxi-lines.geojson"
+  "lines": "episodes/008-zhongxi-lines.geojson",
+  "slug": "008-zhongxi",
+  "url": "ep/008-zhongxi/",
+  "lat": 22.99532,
+  "lng": 120.19358
  },
  {
   "audio": "episodes/007-zhongzheng.mp3",
@@ -45,7 +53,11 @@
   "boundary": "episodes/007-zhongzheng-boundary.geojson",
   "durationSec": 559.2,
   "villages": "episodes/007-zhongzheng-villages.geojson",
-  "lines": "episodes/007-zhongzheng-lines.geojson"
+  "lines": "episodes/007-zhongzheng-lines.geojson",
+  "slug": "007-zhongzheng",
+  "url": "ep/007-zhongzheng/",
+  "lat": 25.03246,
+  "lng": 121.51979
  },
  {
   "audio": "episodes/006-guanyin.mp3",
@@ -61,7 +73,11 @@
   "boundary": "episodes/006-guanyin-boundary.geojson",
   "durationSec": 552.08,
   "villages": "episodes/006-guanyin-villages.geojson",
-  "lines": "episodes/006-guanyin-lines.geojson"
+  "lines": "episodes/006-guanyin-lines.geojson",
+  "slug": "006-guanyin",
+  "url": "ep/006-guanyin/",
+  "lat": 25.0275,
+  "lng": 121.11426
  },
  {
   "audio": "episodes/005-zhushan.mp3",
@@ -77,7 +93,11 @@
   "boundary": "episodes/005-zhushan-boundary.geojson",
   "durationSec": 570.2,
   "villages": "episodes/005-zhushan-villages.geojson",
-  "lines": "episodes/005-zhushan-lines.geojson"
+  "lines": "episodes/005-zhushan-lines.geojson",
+  "slug": "005-zhushan",
+  "url": "ep/005-zhushan/",
+  "lat": 23.69819,
+  "lng": 120.7101
  },
  {
   "audio": "episodes/004-taiping.mp3",
@@ -93,7 +113,11 @@
   "boundary": "episodes/004-taiping-boundary.geojson",
   "durationSec": 580.8,
   "villages": "episodes/004-taiping-villages.geojson",
-  "lines": "episodes/004-taiping-lines.geojson"
+  "lines": "episodes/004-taiping-lines.geojson",
+  "slug": "004-taiping",
+  "url": "ep/004-taiping/",
+  "lat": 24.11488,
+  "lng": 120.77331
  },
  {
   "audio": "episodes/003-fuxing.mp3",
@@ -109,7 +133,11 @@
   "boundary": "episodes/003-fuxing-boundary.geojson",
   "durationSec": 581.36,
   "villages": "episodes/003-fuxing-villages.geojson",
-  "lines": "episodes/003-fuxing-lines.geojson"
+  "lines": "episodes/003-fuxing-lines.geojson",
+  "slug": "003-fuxing",
+  "url": "ep/003-fuxing/",
+  "lat": 24.03299,
+  "lng": 120.42299
  },
  {
   "audio": "episodes/002-xiulin.mp3",
@@ -125,7 +153,11 @@
   "boundary": "episodes/002-xiulin-boundary.geojson",
   "durationSec": 555.28,
   "villages": "episodes/002-xiulin-villages.geojson",
-  "lines": "episodes/002-xiulin-lines.geojson"
+  "lines": "episodes/002-xiulin-lines.geojson",
+  "slug": "002-xiulin",
+  "url": "ep/002-xiulin/",
+  "lat": 24.12383,
+  "lng": 121.48101
  },
  {
   "audio": "episodes/001-manzhou.mp3",
@@ -141,6 +173,10 @@
   "boundary": "episodes/001-manzhou-boundary.geojson",
   "durationSec": 561.6,
   "villages": "episodes/001-manzhou-villages.geojson",
-  "lines": "episodes/001-manzhou-lines.geojson"
+  "lines": "episodes/001-manzhou-lines.geojson",
+  "slug": "001-manzhou",
+  "url": "ep/001-manzhou/",
+  "lat": 22.04932,
+  "lng": 120.84402
  }
 ]
