@@ -1,0 +1,253 @@
+{
+ "episode": 9,
+ "county": "基隆市",
+ "township": "中正區",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "中正區",
+   "lat": 25.14689,
+   "lng": 121.77827,
+   "frac": 0.0038,
+   "source": "township boundary main polygon centroid"
+  },
+  {
+   "name": "彭佳嶼",
+   "lat": 25.62697,
+   "lng": 122.07816,
+   "frac": 0.0133,
+   "source": "township boundary island polygon centroid"
+  },
+  {
+   "name": "基隆港",
+   "lat": 25.14625,
+   "lng": 121.75561,
+   "frac": 0.0304,
+   "source": "Nominatim"
+  },
+  {
+   "name": "和平島（舊稱社寮島）",
+   "lat": 25.1576,
+   "lng": 121.76777,
+   "frac": 0.0339,
+   "source": "Nominatim"
+  },
+  {
+   "name": "八斗子",
+   "lat": 25.14565,
+   "lng": 121.79708,
+   "frac": 0.0367,
+   "source": "village boundary centroid (八斗里)"
+  },
+  {
+   "name": "基隆嶼",
+   "lat": 25.19328,
+   "lng": 121.78576,
+   "frac": 0.0434,
+   "source": "township boundary island polygon centroid"
+  },
+  {
+   "name": "花瓶嶼",
+   "lat": 25.42413,
+   "lng": 121.94645,
+   "frac": 0.0469,
+   "source": "township boundary island polygon centroid"
+  },
+  {
+   "name": "棉花嶼",
+   "lat": 25.48562,
+   "lng": 122.10544,
+   "frac": 0.0483,
+   "source": "township boundary island polygon centroid"
+  },
+  {
+   "name": "信義區",
+   "lat": 25.12504,
+   "lng": 121.77322,
+   "frac": 0.0752,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "仁愛區",
+   "lat": 25.12021,
+   "lng": 121.74268,
+   "frac": 0.0766,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "中山區",
+   "lat": 25.15119,
+   "lng": 121.7309,
+   "frac": 0.078,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "基隆市政府",
+   "lat": 25.13187,
+   "lng": 121.74441,
+   "frac": 0.0917,
+   "source": "Nominatim"
+  },
+  {
+   "name": "中正路",
+   "lat": 25.14,
+   "lng": 121.762,
+   "frac": 0.0976,
+   "source": "OSM road geometry midpoint approx"
+  },
+  {
+   "name": "東岸碼頭",
+   "lat": 25.14141,
+   "lng": 121.75769,
+   "frac": 0.1386,
+   "source": "OSM 東岸碼頭檢查站 node"
+  },
+  {
+   "name": "新豐里",
+   "lat": 25.13731,
+   "lng": 121.78605,
+   "frac": 0.1672,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "長潭里",
+   "lat": 25.14158,
+   "lng": 121.8029,
+   "frac": 0.1767,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "正船里",
+   "lat": 25.13763,
+   "lng": 121.75112,
+   "frac": 0.184,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "二沙灣砲台（海門天險）",
+   "lat": 25.1396,
+   "lng": 121.7568,
+   "frac": 0.2831,
+   "source": "Nominatim"
+  },
+  {
+   "name": "和平島公園",
+   "lat": 25.16029,
+   "lng": 121.7676,
+   "frac": 0.374,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "中正公園",
+   "lat": 25.13252,
+   "lng": 121.74949,
+   "frac": 0.3845,
+   "source": "Nominatim"
+  },
+  {
+   "name": "台船基隆廠",
+   "lat": 25.1562,
+   "lng": 121.76086,
+   "frac": 0.4167,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "正濱漁港",
+   "lat": 25.1524,
+   "lng": 121.76485,
+   "frac": 0.4279,
+   "source": "Nominatim"
+  },
+  {
+   "name": "北寧路／台二線",
+   "lat": 25.146,
+   "lng": 121.79,
+   "frac": 0.4395,
+   "source": "OSM road geometry midpoint approx"
+  },
+  {
+   "name": "碧砂漁港",
+   "lat": 25.14673,
+   "lng": 121.78643,
+   "frac": 0.4493,
+   "source": "Nominatim"
+  },
+  {
+   "name": "八斗子漁港",
+   "lat": 25.14367,
+   "lng": 121.79415,
+   "frac": 0.4524,
+   "source": "Nominatim"
+  },
+  {
+   "name": "長潭漁港",
+   "lat": 25.14064,
+   "lng": 121.80097,
+   "frac": 0.4545,
+   "source": "Nominatim"
+  },
+  {
+   "name": "海科館（原北部火力發電廠）",
+   "lat": 25.14252,
+   "lng": 121.80023,
+   "frac": 0.499,
+   "source": "Nominatim"
+  },
+  {
+   "name": "潮境公園",
+   "lat": 25.14341,
+   "lng": 121.80339,
+   "frac": 0.5371,
+   "source": "Nominatim"
+  },
+  {
+   "name": "望幽谷",
+   "lat": 25.14588,
+   "lng": 121.79815,
+   "frac": 0.5388,
+   "source": "Nominatim"
+  },
+  {
+   "name": "國立臺灣海洋大學",
+   "lat": 25.14969,
+   "lng": 121.77573,
+   "frac": 0.5672,
+   "source": "Nominatim"
+  },
+  {
+   "name": "主普壇",
+   "lat": 25.13215,
+   "lng": 121.74722,
+   "frac": 0.5878,
+   "source": "Nominatim"
+  },
+  {
+   "name": "瑞芳區",
+   "lat": 25.128,
+   "lng": 121.816,
+   "frac": 0.6826,
+   "source": "township boundary clipped-to-map edge"
+  },
+  {
+   "name": "海科館站",
+   "lat": 25.13747,
+   "lng": 121.80011,
+   "frac": 0.6977,
+   "source": "Nominatim"
+  },
+  {
+   "name": "八斗子站",
+   "lat": 25.1365,
+   "lng": 121.80195,
+   "frac": 0.6994,
+   "source": "Nominatim"
+  },
+  {
+   "name": "屏風岩",
+   "lat": 25.48406,
+   "lng": 122.10872,
+   "frac": 0.8562,
+   "source": "township boundary islet polygon centroid"
+  }
+ ]
+}
