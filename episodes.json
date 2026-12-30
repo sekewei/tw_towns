@@ -1,5 +1,21 @@
 [
  {
+  "audio": "episodes/009-keelung-zhongzheng.mp3",
+  "county": "基隆市",
+  "date": "2026-12-30",
+  "duration": "約 9 分 14 秒",
+  "map": "episodes/009-keelung-zhongzheng-map.png",
+  "no": 9,
+  "script": "episodes/009-keelung-zhongzheng-script.txt",
+  "title": "為什麼基隆中正區只有十點二一平方公里，轄區卻一路伸到台灣最北邊的彭佳嶼？",
+  "township": "中正區",
+  "places": "episodes/009-keelung-zhongzheng-places.json",
+  "boundary": "episodes/009-keelung-zhongzheng-boundary.geojson",
+  "durationSec": 553.8,
+  "villages": "episodes/009-keelung-zhongzheng-villages.geojson",
+  "lines": "episodes/009-keelung-zhongzheng-lines.geojson"
+ },
+ {
   "audio": "episodes/008-zhongxi.mp3",
   "county": "臺南市",
   "date": "2026-12-29",
