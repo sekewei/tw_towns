@@ -1,5 +1,25 @@
 [
  {
+  "no": 10,
+  "date": "2026-12-31",
+  "county": "屏東縣",
+  "township": "鹽埔鄉",
+  "title": "為什麼鹽埔鄉不靠海，名字裡卻有一個鹽字？",
+  "audio": "episodes/010-yanpu.mp3",
+  "map": "episodes/010-yanpu-map.png",
+  "script": "episodes/010-yanpu-script.txt",
+  "duration": "約 8 分 52 秒",
+  "places": "episodes/010-yanpu-places.json",
+  "boundary": "episodes/010-yanpu-boundary.geojson",
+  "villages": "episodes/010-yanpu-villages.geojson",
+  "lines": "episodes/010-yanpu-lines.geojson",
+  "durationSec": 531.8,
+  "slug": "010-yanpu",
+  "url": "ep/010-yanpu/",
+  "lat": 22.74261,
+  "lng": 120.5694
+ },
+ {
   "audio": "episodes/009-keelung-zhongzheng.mp3",
   "county": "基隆市",
   "date": "2026-12-30",
