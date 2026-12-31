@@ -1,0 +1,204 @@
+{
+ "episode": 10,
+ "county": "屏東縣",
+ "township": "鹽埔鄉",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "鹽埔鄉",
+   "lat": 22.74018,
+   "lng": 120.56382,
+   "frac": 0.0034,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "高樹鄉",
+   "lat": 22.75825,
+   "lng": 120.60976,
+   "frac": 0.0306,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "三地門鄉（山豬毛）",
+   "lat": 22.7475,
+   "lng": 120.63588,
+   "frac": 0.0332,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "內埔鄉",
+   "lat": 22.70797,
+   "lng": 120.63231,
+   "frac": 0.0351,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "長治鄉",
+   "lat": 22.7148,
+   "lng": 120.57112,
+   "frac": 0.0377,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "九如鄉",
+   "lat": 22.73635,
+   "lng": 120.51317,
+   "frac": 0.0418,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "里港鄉（阿里港）",
+   "lat": 22.76892,
+   "lng": 120.52415,
+   "frac": 0.0433,
+   "source": "township boundary clipped-to-map centroid"
+  },
+  {
+   "name": "鹽北村",
+   "lat": 22.76537,
+   "lng": 120.57899,
+   "frac": 0.1052,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "鹽中村",
+   "lat": 22.75197,
+   "lng": 120.58167,
+   "frac": 0.1067,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "鹽南村",
+   "lat": 22.74932,
+   "lng": 120.57701,
+   "frac": 0.1082,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "新圍村（新莊仔）",
+   "lat": 22.72868,
+   "lng": 120.5627,
+   "frac": 0.1153,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "新二村",
+   "lat": 22.73822,
+   "lng": 120.5537,
+   "frac": 0.1167,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "永隆村（溪埔寮）",
+   "lat": 22.75652,
+   "lng": 120.52194,
+   "frac": 0.1354,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "武洛溪",
+   "lat": 22.75518,
+   "lng": 120.51358,
+   "frac": 0.166,
+   "source": "OSM river geometry point on line"
+  },
+  {
+   "name": "隘寮溪",
+   "lat": 22.75539,
+   "lng": 120.60353,
+   "frac": 0.1824,
+   "source": "OSM river geometry point on line"
+  },
+  {
+   "name": "振興村（西瓜園）",
+   "lat": 22.73173,
+   "lng": 120.60827,
+   "frac": 0.3749,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "高朗村（高朗朗）",
+   "lat": 22.73038,
+   "lng": 120.57989,
+   "frac": 0.3782,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "洛陽村（半分仔）",
+   "lat": 22.73687,
+   "lng": 120.51921,
+   "frac": 0.5047,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "七分仔",
+   "lat": 22.73951,
+   "lng": 120.52864,
+   "frac": 0.5155,
+   "source": "Nominatim (七分子)"
+  },
+  {
+   "name": "彭厝村",
+   "lat": 22.74988,
+   "lng": 120.54321,
+   "frac": 0.5192,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "久愛村（舊隘寮）",
+   "lat": 22.7208,
+   "lng": 120.60102,
+   "frac": 0.7217,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "台二十七線",
+   "lat": 22.74295,
+   "lng": 120.55063,
+   "frac": 0.7605,
+   "source": "OSM road geometry point on line"
+  },
+  {
+   "name": "台二十四線",
+   "lat": 22.72269,
+   "lng": 120.6098,
+   "frac": 0.7766,
+   "source": "OSM road geometry point on line"
+  },
+  {
+   "name": "國道三號",
+   "lat": 22.72052,
+   "lng": 120.52481,
+   "frac": 0.7937,
+   "source": "OSM motorway_junction node area"
+  },
+  {
+   "name": "屏東交流道",
+   "lat": 22.72052,
+   "lng": 120.52481,
+   "frac": 0.7956,
+   "source": "OSM motorway_junction node"
+  },
+  {
+   "name": "大仁科技大學",
+   "lat": 22.72694,
+   "lng": 120.54418,
+   "frac": 0.8325,
+   "source": "OSM named feature center"
+  },
+  {
+   "name": "國立屏北高級中學",
+   "lat": 22.75887,
+   "lng": 120.54367,
+   "frac": 0.8366,
+   "source": "OSM named feature center"
+  },
+  {
+   "name": "鹽埔國民中學",
+   "lat": 22.75408,
+   "lng": 120.57421,
+   "frac": 0.84,
+   "source": "OSM 鹽埔國中 center"
+  }
+ ]
+}
