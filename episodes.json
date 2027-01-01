@@ -1,5 +1,25 @@
 [
  {
+  "no": 11,
+  "date": "2027-01-01",
+  "county": "新竹縣",
+  "township": "關西鎮",
+  "title": "為什麼關西鎮的舊名叫鹹菜甕，後來卻變成和日本地名一樣的關西？",
+  "audio": "episodes/011-guanxi.mp3",
+  "map": "episodes/011-guanxi-map.png",
+  "script": "episodes/011-guanxi-script.txt",
+  "duration": "約 8 分 29 秒",
+  "places": "episodes/011-guanxi-places.json",
+  "boundary": "episodes/011-guanxi-boundary.geojson",
+  "villages": "episodes/011-guanxi-villages.geojson",
+  "lines": "episodes/011-guanxi-lines.geojson",
+  "durationSec": 509.64,
+  "slug": "011-guanxi",
+  "url": "ep/011-guanxi/",
+  "lat": 24.78526,
+  "lng": 121.18662
+ },
+ {
   "no": 10,
   "date": "2026-12-31",
   "county": "屏東縣",
