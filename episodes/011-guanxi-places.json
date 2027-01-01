@@ -1,0 +1,309 @@
+{
+ "episode": 11,
+ "county": "新竹縣",
+ "township": "關西鎮",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "關西鎮",
+   "lat": 24.78793,
+   "lng": 121.18636,
+   "frac": 0.0035,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "龍潭區",
+   "lat": 24.845,
+   "lng": 121.21,
+   "frac": 0.0244,
+   "source": "township boundary clipped-to-map point"
+  },
+  {
+   "name": "新埔鎮",
+   "lat": 24.855,
+   "lng": 121.13,
+   "frac": 0.0275,
+   "source": "township boundary clipped-to-map point"
+  },
+  {
+   "name": "大溪區",
+   "lat": 24.85,
+   "lng": 121.3,
+   "frac": 0.0315,
+   "source": "township boundary clipped-to-map point"
+  },
+  {
+   "name": "復興區",
+   "lat": 24.785,
+   "lng": 121.315,
+   "frac": 0.033,
+   "source": "township boundary clipped-to-map point"
+  },
+  {
+   "name": "尖石鄉",
+   "lat": 24.73,
+   "lng": 121.26,
+   "frac": 0.0358,
+   "source": "township boundary clipped-to-map point"
+  },
+  {
+   "name": "橫山鄉",
+   "lat": 24.735,
+   "lng": 121.16,
+   "frac": 0.0374,
+   "source": "township boundary clipped-to-map point"
+  },
+  {
+   "name": "芎林鄉",
+   "lat": 24.765,
+   "lng": 121.11,
+   "frac": 0.0389,
+   "source": "township boundary clipped-to-map point"
+  },
+  {
+   "name": "鳳山溪",
+   "lat": 24.77417,
+   "lng": 121.17561,
+   "frac": 0.0492,
+   "source": "OSM river geometry point on line"
+  },
+  {
+   "name": "牛欄河",
+   "lat": 24.79984,
+   "lng": 121.18597,
+   "frac": 0.0547,
+   "source": "OSM river geometry point on line"
+  },
+  {
+   "name": "東安里",
+   "lat": 24.79706,
+   "lng": 121.19941,
+   "frac": 0.1475,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "玉山里",
+   "lat": 24.74596,
+   "lng": 121.20894,
+   "frac": 0.1577,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "南雄里",
+   "lat": 24.78828,
+   "lng": 121.17636,
+   "frac": 0.1625,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "石光里",
+   "lat": 24.81425,
+   "lng": 121.12193,
+   "frac": 0.2034,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "北斗里",
+   "lat": 24.79779,
+   "lng": 121.17614,
+   "frac": 0.205,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "北山里",
+   "lat": 24.80422,
+   "lng": 121.16587,
+   "frac": 0.2065,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "西安里",
+   "lat": 24.79286,
+   "lng": 121.17354,
+   "frac": 0.2081,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "南山里",
+   "lat": 24.79001,
+   "lng": 121.16355,
+   "frac": 0.2097,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "東平里",
+   "lat": 24.83385,
+   "lng": 121.1371,
+   "frac": 0.2231,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "大同里",
+   "lat": 24.81514,
+   "lng": 121.15711,
+   "frac": 0.2246,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "仁安里",
+   "lat": 24.81112,
+   "lng": 121.18958,
+   "frac": 0.2262,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "飛鳳山",
+   "lat": 24.76567,
+   "lng": 121.11223,
+   "frac": 0.2341,
+   "source": "Nominatim"
+  },
+  {
+   "name": "外鳥嘴山",
+   "lat": 24.7654,
+   "lng": 121.29283,
+   "frac": 0.2537,
+   "source": "OSM named peak"
+  },
+  {
+   "name": "四寮溪",
+   "lat": 24.79109,
+   "lng": 121.19964,
+   "frac": 0.264,
+   "source": "OSM river geometry point on line"
+  },
+  {
+   "name": "羅屋書院",
+   "lat": 24.78874,
+   "lng": 121.16825,
+   "frac": 0.3906,
+   "source": "Nominatim"
+  },
+  {
+   "name": "錦山里",
+   "lat": 24.77601,
+   "lng": 121.26239,
+   "frac": 0.4851,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "上林里",
+   "lat": 24.78667,
+   "lng": 121.14251,
+   "frac": 0.5578,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "新力里",
+   "lat": 24.78275,
+   "lng": 121.12391,
+   "frac": 0.5594,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "南和里",
+   "lat": 24.80384,
+   "lng": 121.11921,
+   "frac": 0.5625,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "金山里",
+   "lat": 24.76514,
+   "lng": 121.22649,
+   "frac": 0.622,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "東安古橋",
+   "lat": 24.79091,
+   "lng": 121.17986,
+   "frac": 0.6338,
+   "source": "Nominatim 東安橋"
+  },
+  {
+   "name": "牛欄河親水公園",
+   "lat": 24.79233,
+   "lng": 121.18133,
+   "frac": 0.6424,
+   "source": "Nominatim"
+  },
+  {
+   "name": "六福村",
+   "lat": 24.82023,
+   "lng": 121.18161,
+   "frac": 0.6471,
+   "source": "Nominatim"
+  },
+  {
+   "name": "馬武督探索森林",
+   "lat": 24.76797,
+   "lng": 121.28142,
+   "frac": 0.6503,
+   "source": "Nominatim"
+  },
+  {
+   "name": "坪林",
+   "lat": 24.80167,
+   "lng": 121.14,
+   "frac": 0.7093,
+   "source": "Nominatim"
+  },
+  {
+   "name": "雙口塘",
+   "lat": 24.80386,
+   "lng": 121.16161,
+   "frac": 0.7234,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "國立關西高級中學",
+   "lat": 24.79048,
+   "lng": 121.18632,
+   "frac": 0.7612,
+   "source": "Nominatim"
+  },
+  {
+   "name": "關西營區",
+   "lat": 24.82154,
+   "lng": 121.10819,
+   "frac": 0.7986,
+   "source": "OSM named feature"
+  },
+  {
+   "name": "台三線",
+   "lat": 24.82,
+   "lng": 121.171,
+   "frac": 0.869,
+   "source": "OSM primary ref=3 area point"
+  },
+  {
+   "name": "縣道一一八號（羅馬公路）",
+   "lat": 24.78029,
+   "lng": 121.25661,
+   "frac": 0.8733,
+   "source": "OSM secondary ref=118 geometry point"
+  },
+  {
+   "name": "國道三號",
+   "lat": 24.81,
+   "lng": 121.185,
+   "frac": 0.8855,
+   "source": "OSM motorway ref=3 area point"
+  },
+  {
+   "name": "關西交流道",
+   "lat": 24.79897,
+   "lng": 121.17575,
+   "frac": 0.8906,
+   "source": "Nominatim"
+  },
+  {
+   "name": "關西服務區",
+   "lat": 24.80112,
+   "lng": 121.19325,
+   "frac": 0.893,
+   "source": "Nominatim"
+  }
+ ]
+}
