@@ -1,5 +1,25 @@
 [
  {
+  "no": 12,
+  "date": "2027-01-02",
+  "county": "嘉義縣",
+  "township": "義竹鄉",
+  "title": "為什麼義竹鄉明明在嘉義縣，生活圈卻往台南的鹽水和新營靠？",
+  "audio": "episodes/012-yizhu.mp3",
+  "map": "episodes/012-yizhu-map.png",
+  "script": "episodes/012-yizhu-script.txt",
+  "duration": "約 8 分 38 秒",
+  "places": "episodes/012-yizhu-places.json",
+  "boundary": "episodes/012-yizhu-boundary.geojson",
+  "villages": "episodes/012-yizhu-villages.geojson",
+  "lines": "episodes/012-yizhu-lines.geojson",
+  "durationSec": 518.12,
+  "slug": "012-yizhu",
+  "url": "ep/012-yizhu/",
+  "lat": 23.3459,
+  "lng": 120.224
+ },
+ {
   "no": 11,
   "date": "2027-01-01",
   "county": "新竹縣",
