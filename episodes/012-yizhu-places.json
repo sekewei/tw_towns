@@ -1,0 +1,183 @@
+{
+ "episode": 12,
+ "county": "嘉義縣",
+ "township": "義竹鄉",
+ "note": "frac = 地名在講稿第一次出現位置 / 講稿長度；出現時間估計 = frac × 音檔秒數。座標為近似，未逐點驗證對位。",
+ "places": [
+  {
+   "name": "義竹鄉",
+   "lat": 23.3459,
+   "lng": 120.224,
+   "frac": 0.0034,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "新營區",
+   "lat": 23.30168,
+   "lng": 120.2955,
+   "frac": 0.0112,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "朴子市",
+   "lat": 23.4461,
+   "lng": 120.25379,
+   "frac": 0.0198,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "鹿草鄉",
+   "lat": 23.40823,
+   "lng": 120.30455,
+   "frac": 0.0224,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "布袋鎮",
+   "lat": 23.37514,
+   "lng": 120.1763,
+   "frac": 0.0254,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "八掌溪",
+   "lat": 23.31068,
+   "lng": 120.22745,
+   "frac": 0.0284,
+   "source": "OSM river geometry point on line"
+  },
+  {
+   "name": "鹽水區",
+   "lat": 23.29813,
+   "lng": 120.24835,
+   "frac": 0.0329,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "學甲區",
+   "lat": 23.25233,
+   "lng": 120.18423,
+   "frac": 0.0344,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "北門區",
+   "lat": 23.2786,
+   "lng": 120.12567,
+   "frac": 0.0359,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "後壁區",
+   "lat": 23.36208,
+   "lng": 120.34849,
+   "frac": 0.0374,
+   "source": "township boundary centroid"
+  },
+  {
+   "name": "新店村",
+   "lat": 23.32983,
+   "lng": 120.19552,
+   "frac": 0.2082,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "東榮村",
+   "lat": 23.38305,
+   "lng": 120.23319,
+   "frac": 0.2142,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "義竹村",
+   "lat": 23.33721,
+   "lng": 120.2558,
+   "frac": 0.2209,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "後鎮村",
+   "lat": 23.36579,
+   "lng": 120.20598,
+   "frac": 0.2931,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "頭竹村",
+   "lat": 23.33364,
+   "lng": 120.22797,
+   "frac": 0.3125,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "岸內糖廠",
+   "lat": 23.33038,
+   "lng": 120.26277,
+   "frac": 0.4411,
+   "source": "Nominatim"
+  },
+  {
+   "name": "義竹工業區",
+   "lat": 23.35978,
+   "lng": 120.2212,
+   "frac": 0.5421,
+   "source": "Nominatim 義竹產業園區"
+  },
+  {
+   "name": "台十九線",
+   "lat": 23.35808,
+   "lng": 120.25266,
+   "frac": 0.6564,
+   "source": "OSM primary ref=19 geometry point"
+  },
+  {
+   "name": "縣道一六三號",
+   "lat": 23.32804,
+   "lng": 120.22296,
+   "frac": 0.7473,
+   "source": "OSM secondary ref=163 geometry point"
+  },
+  {
+   "name": "市道一七二號",
+   "lat": 23.33737,
+   "lng": 120.24258,
+   "frac": 0.7555,
+   "source": "OSM secondary ref=172 geometry point"
+  },
+  {
+   "name": "新營交流道",
+   "lat": 23.31276,
+   "lng": 120.29426,
+   "frac": 0.7652,
+   "source": "Nominatim"
+  },
+  {
+   "name": "義竹車站",
+   "lat": 23.33953,
+   "lng": 120.24972,
+   "frac": 0.7783,
+   "source": "Nominatim"
+  },
+  {
+   "name": "龍蛟村",
+   "lat": 23.36996,
+   "lng": 120.21877,
+   "frac": 0.8093,
+   "source": "village boundary centroid"
+  },
+  {
+   "name": "南鯤鯓代天府",
+   "lat": 23.2859,
+   "lng": 120.14332,
+   "frac": 0.8164,
+   "source": "Nominatim"
+  },
+  {
+   "name": "東光村",
+   "lat": 23.36984,
+   "lng": 120.24834,
+   "frac": 0.8213,
+   "source": "village boundary centroid"
+  }
+ ]
+}
